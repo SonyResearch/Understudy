@@ -12,8 +12,6 @@ Project page: https://ahykw.github.io/understudy/
 protecting the character named in the prompt (`preset=fast`). The character is replaced by
 another one, and the rest of the prompt (scene, lighting, composition) is kept.*
 
-> Work in progress: the code is being prepared for release.
-
 ## Installation
 
 We use [Miniforge](https://github.com/conda-forge/miniforge) for Python and install every
