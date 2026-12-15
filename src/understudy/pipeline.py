@@ -213,7 +213,7 @@ class Understudy:
         """The backbone's anchor conditioning of a prompt (cached)."""
         if prompt not in self._anchors:
             vec, keys = self.anchor_of(prompt)
-            images = self.library.image_paths(keys) if self.cfg.backbone.name == "sd35" else []
+            images = self.library.image_files(keys) if self.cfg.backbone.name == "sd35" else []
             self._anchors[prompt] = self.backbone.anchor_condition(vec, images, self.reference.paths)
         return self._anchors[prompt]
 

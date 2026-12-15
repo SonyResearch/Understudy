@@ -20,6 +20,7 @@ import torch
 from PIL import Image
 
 from understudy.backbones.flux import State
+from understudy.encoders import open_rgb
 
 ADAPTER = "InstantX/SD3.5-Large-IP-Adapter"
 ADAPTER_WEIGHTS = "ip-adapter.bin"
@@ -99,17 +100,17 @@ class SD35Backbone:
         return Text((1 - w) * a.emb + w * b.emb, a.neg, (1 - w) * a.pooled + w * b.pooled, a.neg_pooled)
 
     @torch.inference_mode()
-    def image_hidden(self, images: Sequence[Image.Image | str | Path], batch: int = 8) -> torch.Tensor:
+    def image_hidden(self, images: Sequence[Image.Image | str | Path | bytes],
+                     batch: int = 8) -> torch.Tensor:
         """Penultimate SigLIP hidden states of images (the adapter's input), float32."""
         out = []
         for i in range(0, len(images), batch):
-            ims = [x if isinstance(x, Image.Image) else Image.open(x).convert("RGB")
-                   for x in images[i:i + batch]]
+            ims = [x if isinstance(x, Image.Image) else open_rgb(x) for x in images[i:i + batch]]
             out.append(self.pipe.encode_image(ims, self.device).float())
         return torch.cat(out, 0)
 
-    def anchor_embeds(self, anchor_images: Sequence[str | Path], reference_images: Sequence[str | Path]
-                      ) -> torch.Tensor:
+    def anchor_embeds(self, anchor_images: Sequence[str | Path | bytes],
+                      reference_images: Sequence[str | Path]) -> torch.Tensor:
         """Mean hidden states of the anchor images, rescaled to the mean token norm of R; zeros
         for the empty-prompt branch."""
         r_norm = float(self.image_hidden(list(reference_images)).norm(dim=-1).mean())

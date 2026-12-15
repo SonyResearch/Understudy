@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-HF_REPO = "AkHyk/understudy-data"     # dataset repository (to be published)
+HF_REPO = "ahykw/understudy-data"  # dataset repository
 
 
 def resolve(cfg, kind: str) -> Path:

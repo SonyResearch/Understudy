@@ -14,6 +14,8 @@ from pathlib import Path
 
 import numpy as np
 
+from understudy import packed
+
 
 def _unit(x: np.ndarray) -> np.ndarray:
     x = np.asarray(x, np.float64)
@@ -48,7 +50,8 @@ def norm_match(v: np.ndarray, target: float) -> np.ndarray:
 class Library:
     emb: np.ndarray                  # (L, 1152) SigLIP embeddings of the library images
     keys: np.ndarray                 # (L,) identifiers
-    images: np.ndarray | None = None  # (L,) image files relative to root (needed by SD3.5)
+    images: np.ndarray | None = None  # (L,) image files relative to root (needed by SD3.5);
+                                      # the released libraries pack them into images.parquet
     root: Path | None = None
 
     @classmethod
@@ -58,11 +61,12 @@ class Library:
             images = z["image"].astype(str) if "image" in z.files else None
             return cls(z["emb"].astype(np.float64), z["key"].astype(str), images, root)
 
-    def image_paths(self, keys: list[str]) -> list[Path]:
+    def image_files(self, keys: list[str]) -> list[Path | bytes]:
+        """The images of ``keys``, as files or as encoded bytes from ``images.parquet``."""
         if self.images is None or self.root is None:
             raise FileNotFoundError("this library has no images")
         index = {str(k): i for i, k in enumerate(self.keys)}
-        return [self.root / self.images[index[k]] for k in keys]
+        return packed.resolve(self.root, "images.parquet", [str(self.images[index[k]]) for k in keys])
 
     def anchor(self, text_emb: np.ndarray, R: np.ndarray, generic_final: np.ndarray,
                q: float = 0.2, k: int = 16) -> tuple[np.ndarray, list[str]]:

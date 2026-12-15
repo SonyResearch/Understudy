@@ -12,3 +12,4 @@ pillow
 pyyaml
 hydra-core>=1.3
 datasets
+pyarrow                # released calibration and library images (Parquet)

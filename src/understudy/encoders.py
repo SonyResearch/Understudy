@@ -59,8 +59,9 @@ def preview(image: Image.Image, size: int = 384, quality: int = 92) -> Image.Ima
         return im.convert("RGB")
 
 
-def open_rgb(path: str | Path) -> Image.Image:
-    with Image.open(path) as im:
+def open_rgb(source: str | Path | bytes) -> Image.Image:
+    """An image file, or the encoded bytes of one (as stored in the released Parquet files)."""
+    with Image.open(io.BytesIO(source) if isinstance(source, bytes) else source) as im:
         return im.convert("RGB")
 
 
@@ -85,20 +86,20 @@ class SiglipEncoder:
         px = self.processor(images=images, return_tensors="pt").pixel_values
         return self.model(px.to(self.device, dtype=self.model.dtype), output_hidden_states=hidden)
 
-    def _batches(self, images: Sequence[Image.Image | str | Path], size: int):
+    def _batches(self, images: Sequence[Image.Image | str | Path | bytes], size: int):
         for i in range(0, len(images), size):
             chunk = images[i:i + size]
             yield [x if isinstance(x, Image.Image) else open_rgb(x) for x in chunk]
 
     @torch.inference_mode()
-    def pooled(self, images: Sequence[Image.Image | str | Path]) -> np.ndarray:
+    def pooled(self, images: Sequence[Image.Image | str | Path | bytes]) -> np.ndarray:
         """(N, 1152) float32 attention-pooled embeddings."""
         out = [self._forward(b, hidden=False).pooler_output.float().cpu()
                for b in self._batches(images, self.batch_size)]
         return torch.cat(out, 0).numpy()
 
     @torch.inference_mode()
-    def tokens(self, images: Sequence[Image.Image | str | Path]) -> torch.Tensor:
+    def tokens(self, images: Sequence[Image.Image | str | Path | bytes]) -> torch.Tensor:
         """(N, P_kept, 1152) float16 unit tokens of the last layer at the kept positions (on device)."""
         out = []
         for b in self._batches(images, self.token_batch_size):

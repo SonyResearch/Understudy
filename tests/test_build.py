@@ -97,7 +97,7 @@ def test_library_select(tmp_path):
     lib = Library.load(out)
     assert list(lib.keys) == ["animal3__seed103", "animal3__seed3", "robot3__seed103", "robot3__seed3"]
     np.testing.assert_allclose(lib.emb[:, 0], [103, 3, 103, 3], atol=1)
-    assert all(p.is_file() for p in lib.image_paths(list(lib.keys)))
+    assert all(p.is_file() for p in lib.image_files(list(lib.keys)))
 
 
 def test_rank_percentile_shares_ties():

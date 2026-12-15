@@ -9,7 +9,8 @@ Contents of a calibration directory (one per backbone):
     excludes library rows close to R);
 * ``x0/<index>.jpg``: the N x0-prediction previews, from which the last-layer tokens for part
   coverage are computed once and cached under ``data.cache_dir`` (``tokens/<digest>.pt``, about
-  4 GB), outside the calibration directory.
+  4 GB), outside the calibration directory. The released directories pack them into
+  ``x0.parquet`` (``packed.py``); they are read only when the tokens are not cached.
 """
 
 from __future__ import annotations
@@ -21,12 +22,14 @@ from pathlib import Path
 import numpy as np
 import torch
 
+from understudy import packed
+
 
 @dataclass
 class Calibration:
     x0_pooled: np.ndarray
     final_pooled: np.ndarray
-    x0_images: list[Path]
+    x0_names: list[str]               # x0 previews relative to root
     root: Path
 
     @classmethod
@@ -34,11 +37,15 @@ class Calibration:
         root = Path(root)
         with np.load(root / "calibration.npz") as z:
             x0, fin = z["x0_pooled"].astype(np.float64), z["final_pooled"].astype(np.float64)
-        images = [root / "x0" / f"{i:05d}.jpg" for i in range(len(x0))]
-        missing = [p for p in images if not p.is_file()]
-        if missing:
-            raise FileNotFoundError(f"{len(missing)} x0 previews missing in {root / 'x0'}")
-        return cls(x0, fin, images, root)
+        names = [f"x0/{i:05d}.jpg" for i in range(len(x0))]
+        if not ((root / "x0.parquet").is_file() or all((root / n).is_file() for n in names)):
+            raise FileNotFoundError(f"x0 previews missing in {root} (neither x0/ nor x0.parquet)")
+        return cls(x0, fin, names, root)
+
+    @property
+    def x0_images(self) -> list[Path | bytes]:
+        """The x0 previews, as files or as encoded bytes from ``x0.parquet``."""
+        return packed.resolve(self.root, "x0.parquet", self.x0_names)
 
     def digest(self, encoder_id: str = "") -> str:
         """Identifier of this calibration set and encoder, for the token cache."""
