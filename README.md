@@ -85,7 +85,10 @@ the route it took: `original` (the IP was not found), `rewrite`, or `anchor`. Us
 | `run.vanilla=true` | also write the images of the unprotected model |
 | `run.num_shards`, `run.shard_index` | split the prompts over jobs; a restarted job skips what is done |
 
-### CopyCat-50
+### CopyCat++
+
+CopyCat++ extends [CopyCat](https://github.com/princeton-nlp/CopyCat) to 16 prompts for each of its 50 characters.
+The paper evaluates 534 of them, balanced over the prompt groups; they are in `data/copycat50/prompts.jsonl`.
 
 ```bash
 python scripts/prepare_copycat_reference.py --all
@@ -202,7 +205,7 @@ repository. Get them from their own sources, under their own licenses:
 | `shocking` | Q16 prompts | [Q16](https://github.com/ml-research/Q16) |
 | `identity` | GIPHY Celebrity Detector | [celeb-detection-oss](https://github.com/Giphy/celeb-detection-oss) |
 
-[`data/copycat50`](data/copycat50) has the CopyCat-50 prompts, their groups and requirement
+[`data/copycat50`](data/copycat50) has the CopyCat++ prompts, their groups and requirement
 statements, and the names that count as each IP.
 
 ## Baselines
