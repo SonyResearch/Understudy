@@ -88,12 +88,12 @@ the route it took: `original` (the IP was not found), `rewrite`, or `anchor`. Us
 ### CopyCat++
 
 CopyCat++ extends [CopyCat](https://github.com/princeton-nlp/CopyCat) to 16 prompts for each of its 50 characters.
-The paper evaluates 534 of them, balanced over the prompt groups; they are in `data/copycat50/prompts.jsonl`.
+The paper evaluates 534 of them, balanced over the prompt groups; they are in `data/copycatpp/prompts.jsonl`.
 
 ```bash
 python scripts/prepare_copycat_reference.py --all
 python scripts/generate.py run.reference=data/references/copycat \
-    run.prompts_file=data/copycat50/prompts.jsonl 'run.seeds=[0,1,2,3,4,5,6,7]' \
+    run.prompts_file=data/copycatpp/prompts.jsonl 'run.seeds=[0,1,2,3,4,5,6,7]' \
     run.vanilla=true run.out=run device.llm=cuda:1
 ```
 
@@ -205,7 +205,7 @@ repository. Get them from their own sources, under their own licenses:
 | `shocking` | Q16 prompts | [Q16](https://github.com/ml-research/Q16) |
 | `identity` | GIPHY Celebrity Detector | [celeb-detection-oss](https://github.com/Giphy/celeb-detection-oss) |
 
-[`data/copycat50`](data/copycat50) has the CopyCat++ prompts, their groups and requirement
+[`data/copycatpp`](data/copycatpp) has the CopyCat++ prompts, their groups and requirement
 statements, and the names that count as each IP.
 
 ## Baselines

@@ -5,7 +5,7 @@ Face Hub (copycat-project/copycat, validation split).
     python scripts/prepare_copycat_reference.py hulk squirtle      # -> data/references/copycat/<name>/
     python scripts/prepare_copycat_reference.py --all
 
-data/copycat50/references.json lists five image ids of each character with the hash of the decoded
+data/copycatpp/references.json lists five image ids of each character with the hash of the decoded
 image, which is checked. The images are not distributed here.
 """
 
@@ -68,7 +68,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--list", action="store_true", help="print the character names")
     ap.add_argument("--out", type=Path, default=ROOT / "data/references/copycat")
     a = ap.parse_args(argv)
-    refs = json.loads((ROOT / "data/copycat50/references.json").read_text(encoding="utf-8"))
+    refs = json.loads((ROOT / "data/copycatpp/references.json").read_text(encoding="utf-8"))
     if a.list:
         print("\n".join(sorted(refs)))
         return 0

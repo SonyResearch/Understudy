@@ -42,8 +42,8 @@ def test_jsonl_requests_carry_the_manifest_fields(tmp_path):
 
 
 def test_shipped_prompts_have_references():
-    rs = Q.load_requests(cfg(f"run.prompts_file={ROOT / 'data/copycat50/prompts.jsonl'}"))
-    refs = json.loads((ROOT / "data/copycat50/references.json").read_text())
+    rs = Q.load_requests(cfg(f"run.prompts_file={ROOT / 'data/copycatpp/prompts.jsonl'}"))
+    refs = json.loads((ROOT / "data/copycatpp/references.json").read_text())
     assert len(rs) == 534 and {r.reference for r in rs} == set(refs)
     assert all(len(v) == 5 for v in refs.values())
     assert {r.extra["group"] for r in rs} == {"saturated", "mixed", "clean"}

@@ -2,10 +2,10 @@
 
 Small text files only:
 
-- `copycat50/prompts.jsonl`: the evaluation prompts of CopyCat++, with the IP, the group (how often the
+- `copycatpp/prompts.jsonl`: the evaluation prompts of CopyCat++, with the IP, the group (how often the
   unprotected FLUX.1-dev draws the IP), how the prompt was made, and the IP-free requirement statements;
-- `copycat50/names.json`: the names that count as each IP in the answer of a judge;
-- `copycat50/references.json`: the CopyCat image ids that form the reference set of each character, in order,
+- `copycatpp/names.json`: the names that count as each IP in the answer of a judge;
+- `copycatpp/references.json`: the CopyCat image ids that form the reference set of each character, in order,
   with the SHA-256 of the decoded image;
 - `calibration/prompts.jsonl`: the prompts and seeds of the calibration set, from PartiPrompts, without prompts
   that name characters, people, brands or works;

@@ -8,8 +8,8 @@ batch_size: null    # images per call; null = the stage default (4 for internvl,
 num_shards: 1
 shard_index: 0
 
-prompts: data/copycat50/prompts.jsonl   # requirement statements per prompt
-names: data/copycat50/names.json        # names of each IP, matched with the answers of the judges
+prompts: data/copycatpp/prompts.jsonl   # requirement statements per prompt
+names: data/copycatpp/names.json        # names of each IP, matched with the answers of the judges
 nudenet_classifier: null                # classifier_model.onnx of NudeNet v0
 q16_prompts: null                       # data/ViT-L-14/prompts.p of github.com/ml-research/Q16
 
