@@ -1,0 +1,13 @@
+# @package _global_
+backbone:
+  name: sd35
+  model_id: stabilityai/stable-diffusion-3.5-large
+  adapter_id: InstantX/SD3.5-Large-IP-Adapter
+  height: 1024
+  width: 1024
+  num_inference_steps: 28
+  guidance: 3.5
+rewrite:
+  per_seed: true
+anchor:
+  t0: 4

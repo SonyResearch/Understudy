@@ -1,0 +1,8 @@
+# @package _global_
+# Strongest regardless of cost: up to eight rewrites (K = 8); the anchor-guided result is
+# audited and retried up to three times.
+rewrite:
+  max_rounds: 8
+anchor:
+  audit: true
+  max_retries: 3

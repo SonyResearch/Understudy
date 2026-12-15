@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+# Downloaded or generated data
+outputs/
+cache/
+data/references/
+*.npz
+*.safetensors
+third_party/

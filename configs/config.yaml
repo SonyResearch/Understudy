@@ -1,0 +1,15 @@
+# Understudy configuration. Choose a backbone, a preset, and a task, and override any value:
+#   python scripts/generate.py backbone=sd35 preset=max rewrite.max_rounds=4 ...
+defaults:
+  - schema
+  - backbone: flux
+  - preset: fast
+  - task: ip
+  - _self_
+
+hydra:
+  run:
+    dir: ${run.out}
+  output_subdir: .hydra
+  job:
+    chdir: false

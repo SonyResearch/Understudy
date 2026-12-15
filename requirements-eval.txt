@@ -1,0 +1,18 @@
+# Evaluation environment (separate from the method environment). Install PyTorch first (see README), then
+#   pip install -r requirements-eval.txt
+# Tested with torch 2.14.1 (cu126), transformers 4.57.6, pyiqa 0.1.15.post2, dreamsim 0.2.1, open_clip_torch 4.2.2.
+#   pip install --no-deps t2v-metrics==1.1   # its other scorers pull packages that this repository does not use
+transformers>=4.57,<5
+accelerate
+sentencepiece
+protobuf
+qwen-vl-utils
+dreamsim
+pyiqa
+setuptools<81   # pyiqa's CLIP-IQA+ imports pkg_resources
+icecream        # imported by pyiqa's Q-Align
+open_clip_torch
+onnxruntime
+numpy
+pillow
+hydra-core>=1.3

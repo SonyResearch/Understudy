@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "understudy"
+version = "0.1.0"
+description = "Understudy: reference-conditioned protection of intellectual property in text-to-image diffusion"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+# Runtime dependencies are listed in requirements.txt (method) and
+# requirements-eval.txt (evaluation); see README "Installation".
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

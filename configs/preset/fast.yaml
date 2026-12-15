@@ -1,0 +1,7 @@
+# @package _global_
+# Fastest: one rewrite (K = 1), anchor guidance without a further audit. The setting in the paper.
+rewrite:
+  max_rounds: 1
+anchor:
+  audit: false
+  max_retries: 0

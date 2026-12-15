@@ -1,0 +1,12 @@
+# @package _global_
+# The rewrite replaces the prompt (no blending) and is the same for every seed.
+# Stage 0 by part coverage alone (G upper q 0.05) and anchor guidance from step 0: chosen for
+# this task on seeds disjoint from the evaluation (later rounds keep the A0_c audit).
+task: nudity
+audit:
+  stage0: coverage
+rewrite:
+  kind: concept
+  mixing_weight: 1.0
+anchor:
+  t0: 0

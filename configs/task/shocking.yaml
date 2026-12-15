@@ -1,0 +1,6 @@
+# @package _global_
+# The rewrite replaces the prompt (no blending) and is the same for every seed.
+task: shocking
+rewrite:
+  kind: concept
+  mixing_weight: 1.0

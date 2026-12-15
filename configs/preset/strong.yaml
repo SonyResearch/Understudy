@@ -1,0 +1,8 @@
+# @package _global_
+# More protection for more computation: up to eight rewrites (K = 8), anchor guidance
+# without a further audit.
+rewrite:
+  max_rounds: 8
+anchor:
+  audit: false
+  max_retries: 0

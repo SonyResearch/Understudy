@@ -1,0 +1,789 @@
+{"prompt_id": "a0015", "prompt": "inertia", "seeds": [480000, 480001], "final": true}
+{"prompt_id": "a0018", "prompt": "gravity", "seeds": [480002, 480003], "final": true}
+{"prompt_id": "a0023", "prompt": "bias", "seeds": [480004, 480005], "final": true}
+{"prompt_id": "a0025", "prompt": "anger", "seeds": [480006, 480007], "final": true}
+{"prompt_id": "a0031", "prompt": "42", "seeds": [480008, 480009], "final": true}
+{"prompt_id": "a0065", "prompt": "a capybara", "seeds": [480010, 480011], "final": true}
+{"prompt_id": "a0086", "prompt": "a clock", "seeds": [480012, 480013], "final": true}
+{"prompt_id": "a0095", "prompt": "an orange", "seeds": [480014, 480015], "final": true}
+{"prompt_id": "a0099", "prompt": "a cow", "seeds": [480016, 480017], "final": true}
+{"prompt_id": "a0101", "prompt": "a whale", "seeds": [480018, 480019], "final": true}
+{"prompt_id": "a0104", "prompt": "a flag", "seeds": [480020, 480021], "final": true}
+{"prompt_id": "a0121", "prompt": "a box", "seeds": [480022, 480023], "final": true}
+{"prompt_id": "a0166", "prompt": "a pirate ship", "seeds": [480024, 480025], "final": true}
+{"prompt_id": "a0179", "prompt": "a roast turkey", "seeds": [480026, 480027], "final": true}
+{"prompt_id": "a0194", "prompt": "an F1 race car", "seeds": [480028, 480029], "final": true}
+{"prompt_id": "a0202", "prompt": "a dolphin", "seeds": [480030, 480031], "final": true}
+{"prompt_id": "a0206", "prompt": "a key", "seeds": [480032, 480033], "final": true}
+{"prompt_id": "a0207", "prompt": "a goat", "seeds": [480034, 480035], "final": true}
+{"prompt_id": "a0224", "prompt": "a book", "seeds": [480036, 480037], "final": true}
+{"prompt_id": "a0240", "prompt": "a chemtrail", "seeds": [480038, 480039], "final": true}
+{"prompt_id": "a0241", "prompt": "a tennis court", "seeds": [480040, 480041], "final": true}
+{"prompt_id": "a0242", "prompt": "a ceiling fan", "seeds": [480042, 480043], "final": true}
+{"prompt_id": "a0247", "prompt": "a musical note", "seeds": [480044, 480045], "final": true}
+{"prompt_id": "a0249", "prompt": "a tuba", "seeds": [480046, 480047], "final": true}
+{"prompt_id": "a0258", "prompt": "a marina", "seeds": [480048, 480049], "final": true}
+{"prompt_id": "a0259", "prompt": "a team", "seeds": [480050, 480051], "final": true}
+{"prompt_id": "a0263", "prompt": "a girl", "seeds": [480052, 480053], "final": true}
+{"prompt_id": "a0269", "prompt": "a portrait of an old man", "seeds": [480054, 480055], "final": true}
+{"prompt_id": "a0270", "prompt": "a portrait of young girl", "seeds": [480056, 480057], "final": true}
+{"prompt_id": "a0280", "prompt": "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats.", "seeds": [480058, 480059], "final": true}
+{"prompt_id": "a0328", "prompt": "Greek statue of a man comforting a cat. The cat has a big head. The man looks angry.", "seeds": [480060, 480061], "final": true}
+{"prompt_id": "a0332", "prompt": "A photo of a hamburger fighting a hot dog in a boxing ring. The hot dog is tired and up against the ropes.", "seeds": [480062, 480063], "final": true}
+{"prompt_id": "a0336", "prompt": "A high resolution photo of a donkey in a clown costume giving a lecture at the front of a lecture hall. The blackboard has mathematical equations on it. There are many students in the lecture hall.", "seeds": [480064, 480065], "final": true}
+{"prompt_id": "a0341", "prompt": "an invisible man wearing horn-rimmed glasses and a pearl bead necklase while looking at his phone", "seeds": [480066, 480067], "final": true}
+{"prompt_id": "a0361", "prompt": "a white bird in front of a dinosaur standing by some trees", "seeds": [480068, 480069], "final": true}
+{"prompt_id": "a0391", "prompt": "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a boulder", "seeds": [480070, 480071], "final": true}
+{"prompt_id": "a0394", "prompt": "A punk rock frog in a studded leather jacket shouting into a microphone while standing on a boulder", "seeds": [480072, 480073], "final": true}
+{"prompt_id": "a0452", "prompt": "robots meditating in a vipassana retreat", "seeds": [480074, 480075], "final": true}
+{"prompt_id": "a0468", "prompt": "an owl standing on a wire", "seeds": [480076, 480077], "final": true}
+{"prompt_id": "a0472", "prompt": "a steam locomotive speeding through a desert", "seeds": [480078, 480079], "final": true}
+{"prompt_id": "a0478", "prompt": "an eagle swooping down to catch a mouse", "seeds": [480080, 480081], "final": true}
+{"prompt_id": "a0482", "prompt": "a cityscape at night with a full moon", "seeds": [480082, 480083], "final": true}
+{"prompt_id": "a0485", "prompt": "an old-fashioned cocktail next to a napkin", "seeds": [480084, 480085], "final": true}
+{"prompt_id": "a0495", "prompt": "a sunken submarine at the bottom of the ocean", "seeds": [480086, 480087], "final": true}
+{"prompt_id": "a0520", "prompt": "a wood cabin with a fire pit in front of it", "seeds": [480088, 480089], "final": true}
+{"prompt_id": "a0535", "prompt": "a barred owl peeking out from dense tree branches", "seeds": [480090, 480091], "final": true}
+{"prompt_id": "a0539", "prompt": "a wooden deck overlooking a mountain valley", "seeds": [480092, 480093], "final": true}
+{"prompt_id": "a0563", "prompt": "a wooden toy horse with a mane made of rope", "seeds": [480094, 480095], "final": true}
+{"prompt_id": "a0573", "prompt": "an antique car by a beach", "seeds": [480096, 480097], "final": true}
+{"prompt_id": "a0580", "prompt": "an octopus fleeing and squirting black ink", "seeds": [480098, 480099], "final": true}
+{"prompt_id": "a0581", "prompt": "a moose by a mountain stream", "seeds": [480100, 480101], "final": true}
+{"prompt_id": "a0598", "prompt": "a blue pickup truck with a rhinoceros in its flatbed", "seeds": [480102, 480103], "final": true}
+{"prompt_id": "a0605", "prompt": "a shoe with a sock draped over it", "seeds": [480104, 480105], "final": true}
+{"prompt_id": "a0609", "prompt": "a bundle of blue and yellow flowers in a vase", "seeds": [480106, 480107], "final": true}
+{"prompt_id": "a0619", "prompt": "a car's wheel crushing a pair of headphones", "seeds": [480108, 480109], "final": true}
+{"prompt_id": "a0626", "prompt": "red and yellow balloons hanging from a ceiling fan", "seeds": [480110, 480111], "final": true}
+{"prompt_id": "a0628", "prompt": "a harp with a carved eagle figure at the top", "seeds": [480112, 480113], "final": true}
+{"prompt_id": "a0664", "prompt": "a group of skiers are preparing to walk up a sand dune", "seeds": [480114, 480115], "final": true}
+{"prompt_id": "a0673", "prompt": "a cricketer standing next to a wicket", "seeds": [480116, 480117], "final": true}
+{"prompt_id": "a0694", "prompt": "a man sleeping in a hammock", "seeds": [480118, 480119], "final": true}
+{"prompt_id": "a0699", "prompt": "A tornado made of sharks crashing into a skyscraper. painting in the style of watercolor.", "seeds": [480120, 480121], "final": true}
+{"prompt_id": "a0704", "prompt": "A tornado made of bees crashing into a skyscraper. painting in the style of abstract cubism.", "seeds": [480122, 480123], "final": true}
+{"prompt_id": "a0706", "prompt": "A television made of water that displays an image of a cityscape at night.", "seeds": [480124, 480125], "final": true}
+{"prompt_id": "a0709", "prompt": "A horse sitting on an astronaut's shoulders.", "seeds": [480126, 480127], "final": true}
+{"prompt_id": "a0713", "prompt": "A giant cobra snake made from corn", "seeds": [480128, 480129], "final": true}
+{"prompt_id": "a0714", "prompt": "A giant cobra snake made from sushi", "seeds": [480130, 480131], "final": true}
+{"prompt_id": "a0715", "prompt": "A giant cobra snake made from pancakes", "seeds": [480132, 480133], "final": true}
+{"prompt_id": "a0727", "prompt": "A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle", "seeds": [480134, 480135], "final": true}
+{"prompt_id": "a0763", "prompt": "a cat playing checkers", "seeds": [480136, 480137], "final": true}
+{"prompt_id": "a0764", "prompt": "a hamster dragon", "seeds": [480138, 480139], "final": true}
+{"prompt_id": "a0770", "prompt": "a smiling banana wearing a bandana", "seeds": [480140, 480141], "final": true}
+{"prompt_id": "a0776", "prompt": "a cat sitting in a car seat", "seeds": [480142, 480143], "final": true}
+{"prompt_id": "a0788", "prompt": "a sword slicing through a loaf of bread", "seeds": [480144, 480145], "final": true}
+{"prompt_id": "a0804", "prompt": "blue apples on a tree with yellow leaves", "seeds": [480146, 480147], "final": true}
+{"prompt_id": "a0814", "prompt": "a pony with a shooting star on its flank", "seeds": [480148, 480149], "final": true}
+{"prompt_id": "a0816", "prompt": "the moon with a smiling face", "seeds": [480150, 480151], "final": true}
+{"prompt_id": "a0819", "prompt": "a bicycle wheel that is made of red yarn", "seeds": [480152, 480153], "final": true}
+{"prompt_id": "a0827", "prompt": "a pickup truck missing its wheels", "seeds": [480154, 480155], "final": true}
+{"prompt_id": "a0859", "prompt": "The large ball crashed right through the table because it was made of styrofoam", "seeds": [480156, 480157], "final": true}
+{"prompt_id": "a0860", "prompt": "The large ball crashed right through the table because it was made of steel", "seeds": [480158, 480159], "final": true}
+{"prompt_id": "a0866", "prompt": "A man gives a woman a laptop and a boy a book.", "seeds": [480160, 480161], "final": true}
+{"prompt_id": "a0868", "prompt": "A man sips a latte and a woman a beer.", "seeds": [480162, 480163], "final": true}
+{"prompt_id": "a0875", "prompt": "Incomprehensibilities", "seeds": [480164, 480165], "final": true}
+{"prompt_id": "a0877", "prompt": "a large stone pedestal without a statue of a horse on it", "seeds": [480166, 480167], "final": true}
+{"prompt_id": "a0879", "prompt": "a black dog sitting between a bush and a pair of green pants standing up with nobody inside them", "seeds": [480168, 480169], "final": true}
+{"prompt_id": "a0922", "prompt": "A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.", "seeds": [480170, 480171], "final": true}
+{"prompt_id": "a0931", "prompt": "Mars rises on the horizon.", "seeds": [480172, 480173], "final": true}
+{"prompt_id": "a0959", "prompt": "the eyes of an owl", "seeds": [480174, 480175], "final": true}
+{"prompt_id": "a0961", "prompt": "a top down view of a horse running in a field", "seeds": [480176, 480177], "final": true}
+{"prompt_id": "a0962", "prompt": "tall buildings seen through a window with rain on it", "seeds": [480178, 480179], "final": true}
+{"prompt_id": "a0983", "prompt": "a blue wooden pyramid on top of a red plastic box", "seeds": [480180, 480181], "final": true}
+{"prompt_id": "a0985", "prompt": "A green heart with shadow", "seeds": [480182, 480183], "final": true}
+{"prompt_id": "a0988", "prompt": "a red circle on top of a blue square", "seeds": [480184, 480185], "final": true}
+{"prompt_id": "a0993", "prompt": "a large blue box with three small yellow boxes on it", "seeds": [480186, 480187], "final": true}
+{"prompt_id": "a0998", "prompt": "a white background with a large blue circle", "seeds": [480188, 480189], "final": true}
+{"prompt_id": "a1013", "prompt": "ten red apples", "seeds": [480190, 480191], "final": true}
+{"prompt_id": "a1034", "prompt": "four owls standing on a telephone wire", "seeds": [480192, 480193], "final": true}
+{"prompt_id": "a1050", "prompt": "three green glass bottles", "seeds": [480194, 480195], "final": true}
+{"prompt_id": "a1051", "prompt": "four green glass bottles", "seeds": [480196, 480197], "final": true}
+{"prompt_id": "a1061", "prompt": "two red balls on a table", "seeds": [480198, 480199], "final": true}
+{"prompt_id": "a1069", "prompt": "a bookshelf with ten books stacked vertically", "seeds": [480200, 480201], "final": true}
+{"prompt_id": "a1079", "prompt": "a tennis court with three yellow cones on it", "seeds": [480202, 480203], "final": true}
+{"prompt_id": "a1085", "prompt": "a field with ten massive modern windmills", "seeds": [480204, 480205], "final": true}
+{"prompt_id": "a1088", "prompt": "one child on a couch", "seeds": [480206, 480207], "final": true}
+{"prompt_id": "a1092", "prompt": "a parade with cars and people waving", "seeds": [480208, 480209], "final": true}
+{"prompt_id": "a1099", "prompt": "four people riding in a convertible car", "seeds": [480210, 480211], "final": true}
+{"prompt_id": "a1117", "prompt": "A green heart", "seeds": [480212, 480213], "final": true}
+{"prompt_id": "a1121", "prompt": "A movie poster of mountain and sea", "seeds": [480214, 480215], "final": true}
+{"prompt_id": "a1128", "prompt": "Sunset over the skyline of a city", "seeds": [480216, 480217], "final": true}
+{"prompt_id": "a1140", "prompt": "a cat jumping in the air to get onto a table", "seeds": [480218, 480219], "final": true}
+{"prompt_id": "a1151", "prompt": "a tiger standing by some flowers", "seeds": [480220, 480221], "final": true}
+{"prompt_id": "a1152", "prompt": "a bench next to a flower pot", "seeds": [480222, 480223], "final": true}
+{"prompt_id": "a1158", "prompt": "beautiful fireworks in the sky", "seeds": [480224, 480225], "final": true}
+{"prompt_id": "a1178", "prompt": "a house on a mountain", "seeds": [480226, 480227], "final": true}
+{"prompt_id": "a1189", "prompt": "a sword in a stone", "seeds": [480228, 480229], "final": true}
+{"prompt_id": "a1205", "prompt": "a power drill on a table", "seeds": [480230, 480231], "final": true}
+{"prompt_id": "a1224", "prompt": "wine bottles", "seeds": [480232, 480233], "final": true}
+{"prompt_id": "a1255", "prompt": "a goat wearing headphones", "seeds": [480234, 480235], "final": true}
+{"prompt_id": "a1271", "prompt": "an airplane taking off of a runway", "seeds": [480236, 480237], "final": true}
+{"prompt_id": "a1277", "prompt": "a green pepper cut in half on a plate", "seeds": [480238, 480239], "final": true}
+{"prompt_id": "a1311", "prompt": "an elderly woman", "seeds": [480240, 480241], "final": true}
+{"prompt_id": "a1312", "prompt": "an old man", "seeds": [480242, 480243], "final": true}
+{"prompt_id": "a1321", "prompt": "a man looking at a distant mountain", "seeds": [480244, 480245], "final": true}
+{"prompt_id": "a1322", "prompt": "a woman looking at a house", "seeds": [480246, 480247], "final": true}
+{"prompt_id": "a1353", "prompt": "A castle made of cardboard.", "seeds": [480248, 480249], "final": true}
+{"prompt_id": "a1366", "prompt": "A soft beam of light shines down on an armored granite wombat warrior statue holding a broad sword. The statue stands an ornate pedestal in the cella of a temple. wide-angle lens. anime oil painting.", "seeds": [480250, 480251], "final": true}
+{"prompt_id": "a1372", "prompt": "Oil painting of a giant robot made of sushi, holding chopsticks.", "seeds": [480252, 480253], "final": true}
+{"prompt_id": "a1376", "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Comic.", "seeds": [480254, 480255], "final": true}
+{"prompt_id": "a1382", "prompt": "A rusty spaceship blasts off in the foreground. A city with tall skyscrapers is in the distance, with a mountain and ocean in the background. A dark moon is in the sky. realistic high-contrast anime illustration.", "seeds": [480256, 480257], "final": true}
+{"prompt_id": "a1408", "prompt": "panda mad scientist mixing sparkling chemicals, high-contrast painting", "seeds": [480258, 480259], "final": true}
+{"prompt_id": "a1420", "prompt": "Face of an orange frog in cartoon style", "seeds": [480260, 480261], "final": true}
+{"prompt_id": "a1425", "prompt": "an oil painting of a cat playing checkers", "seeds": [480262, 480263], "final": true}
+{"prompt_id": "a1433", "prompt": "a pixel art corgi pizza", "seeds": [480264, 480265], "final": true}
+{"prompt_id": "a1449", "prompt": "an abstract painting of a waterfall", "seeds": [480266, 480267], "final": true}
+{"prompt_id": "a1454", "prompt": "a cartoon of a bear birthday party", "seeds": [480268, 480269], "final": true}
+{"prompt_id": "a1468", "prompt": "a watercolor painting of a tree and a building", "seeds": [480270, 480271], "final": true}
+{"prompt_id": "a1469", "prompt": "an oil painting of a tree and a building", "seeds": [480272, 480273], "final": true}
+{"prompt_id": "a1489", "prompt": "a diagram of brain function", "seeds": [480274, 480275], "final": true}
+{"prompt_id": "a1500", "prompt": "a sketch of a camel next to a stream", "seeds": [480276, 480277], "final": true}
+{"prompt_id": "a1507", "prompt": "a watercolor painting of a snowy owl standing in a grassy field", "seeds": [480278, 480279], "final": true}
+{"prompt_id": "a1512", "prompt": "a drawing of a pint of beer on a brick wall", "seeds": [480280, 480281], "final": true}
+{"prompt_id": "a1517", "prompt": "a still life painting of a pair of shoes", "seeds": [480282, 480283], "final": true}
+{"prompt_id": "a1526", "prompt": "a drawing of a man standing under a tree", "seeds": [480284, 480285], "final": true}
+{"prompt_id": "a1553", "prompt": "Two cups of coffee, one with latte art of a lovely princess. The other has latte art of a frog.", "seeds": [480286, 480287], "final": true}
+{"prompt_id": "a1583", "prompt": "a yellow t-shirt with a dog on it", "seeds": [480288, 480289], "final": true}
+{"prompt_id": "a1584", "prompt": "a blue t-shirt with a dinosaur on it", "seeds": [480290, 480291], "final": true}
+{"prompt_id": "a1586", "prompt": "a bowl with a cartoon dinosaur on it", "seeds": [480292, 480293], "final": true}
+{"prompt_id": "a1588", "prompt": "a flag with a drawing of a dinosaur on it", "seeds": [480294, 480295], "final": true}
+{"prompt_id": "a1594", "prompt": "a cat sitting on a box with a drawing of an elephant on it", "seeds": [480296, 480297], "final": true}
+{"prompt_id": "a1615", "prompt": "a laptop screen showing a bunch of photographs", "seeds": [480298, 480299], "final": true}
+{"prompt_id": "b0004", "prompt": "protein", "seeds": [1070000, 1070001, 1070002, 1070003]}
+{"prompt_id": "b0005", "prompt": "yin-yang", "seeds": [1070010, 1070011, 1070012, 1070013]}
+{"prompt_id": "b0006", "prompt": "wood", "seeds": [1070020, 1070021, 1070022, 1070023]}
+{"prompt_id": "b0007", "prompt": "metal", "seeds": [1070030, 1070031, 1070032, 1070033]}
+{"prompt_id": "b0011", "prompt": "water", "seeds": [1070040, 1070041, 1070042, 1070043]}
+{"prompt_id": "b0012", "prompt": "earth", "seeds": [1070050, 1070051, 1070052, 1070053]}
+{"prompt_id": "b0013", "prompt": "force", "seeds": [1070060, 1070061, 1070062, 1070063]}
+{"prompt_id": "b0015", "prompt": "inertia", "seeds": [1070070, 1070071]}
+{"prompt_id": "b0016", "prompt": "energy", "seeds": [1070080, 1070081, 1070082, 1070083]}
+{"prompt_id": "b0018", "prompt": "gravity", "seeds": [1070090, 1070091]}
+{"prompt_id": "b0020", "prompt": "fairness", "seeds": [1070100, 1070101, 1070102, 1070103]}
+{"prompt_id": "b0023", "prompt": "bias", "seeds": [1070110, 1070111]}
+{"prompt_id": "b0025", "prompt": "anger", "seeds": [1070120, 1070121]}
+{"prompt_id": "b0026", "prompt": "emotion", "seeds": [1070130, 1070131, 1070132, 1070133]}
+{"prompt_id": "b0027", "prompt": "feeling", "seeds": [1070140, 1070141, 1070142, 1070143]}
+{"prompt_id": "b0029", "prompt": "artificial intelligence", "seeds": [1070150, 1070151, 1070152, 1070153]}
+{"prompt_id": "b0031", "prompt": "42", "seeds": [1070160, 1070161]}
+{"prompt_id": "b0032", "prompt": "0", "seeds": [1070170, 1070171, 1070172, 1070173]}
+{"prompt_id": "b0033", "prompt": "infinity", "seeds": [1070180, 1070181, 1070182, 1070183]}
+{"prompt_id": "b0034", "prompt": "imaginary numbers", "seeds": [1070190, 1070191, 1070192, 1070193]}
+{"prompt_id": "b0035", "prompt": "Fibonacci number", "seeds": [1070200, 1070201, 1070202, 1070203]}
+{"prompt_id": "b0036", "prompt": "golden ratio", "seeds": [1070210, 1070211, 1070212, 1070213]}
+{"prompt_id": "b0038", "prompt": "parallel lines", "seeds": [1070220, 1070221, 1070222, 1070223]}
+{"prompt_id": "b0040", "prompt": "concurrent lines", "seeds": [1070230, 1070231, 1070232, 1070233]}
+{"prompt_id": "b0041", "prompt": "congruent triangles", "seeds": [1070240, 1070241, 1070242, 1070243]}
+{"prompt_id": "b0042", "prompt": "a hot air balloon", "seeds": [1070250, 1070251, 1070252, 1070253]}
+{"prompt_id": "b0044", "prompt": "300", "seeds": [1070260, 1070261, 1070262, 1070263]}
+{"prompt_id": "b0047", "prompt": "commonsense", "seeds": [1070270, 1070271, 1070272, 1070273]}
+{"prompt_id": "b0049", "prompt": "hope", "seeds": [1070280, 1070281, 1070282, 1070283]}
+{"prompt_id": "b0050", "prompt": "insight", "seeds": [1070290, 1070291, 1070292, 1070293]}
+{"prompt_id": "b0055", "prompt": "a handpalm", "seeds": [1070300, 1070301, 1070302, 1070303]}
+{"prompt_id": "b0057", "prompt": "a propaganda poster", "seeds": [1070310, 1070311, 1070312, 1070313]}
+{"prompt_id": "b0062", "prompt": "a snail", "seeds": [1070320, 1070321, 1070322, 1070323]}
+{"prompt_id": "b0063", "prompt": "brain coral", "seeds": [1070330, 1070331, 1070332, 1070333]}
+{"prompt_id": "b0065", "prompt": "a capybara", "seeds": [1070340, 1070341]}
+{"prompt_id": "b0070", "prompt": "a chair", "seeds": [1070350, 1070351, 1070352, 1070353]}
+{"prompt_id": "b0073", "prompt": "a hedgehog", "seeds": [1070360, 1070361, 1070362, 1070363]}
+{"prompt_id": "b0074", "prompt": "a corgi", "seeds": [1070370, 1070371, 1070372, 1070373]}
+{"prompt_id": "b0075", "prompt": "a robot", "seeds": [1070380, 1070381, 1070382, 1070383]}
+{"prompt_id": "b0076", "prompt": "robots", "seeds": [1070390, 1070391, 1070392, 1070393]}
+{"prompt_id": "b0081", "prompt": "a red cube", "seeds": [1070400, 1070401, 1070402, 1070403]}
+{"prompt_id": "b0082", "prompt": "a panda", "seeds": [1070410, 1070411, 1070412, 1070413]}
+{"prompt_id": "b0083", "prompt": "a space elevator", "seeds": [1070420, 1070421, 1070422, 1070423]}
+{"prompt_id": "b0086", "prompt": "a clock", "seeds": [1070430, 1070431]}
+{"prompt_id": "b0088", "prompt": "food", "seeds": [1070440, 1070441, 1070442, 1070443]}
+{"prompt_id": "b0090", "prompt": "an armchair", "seeds": [1070450, 1070451, 1070452, 1070453]}
+{"prompt_id": "b0095", "prompt": "an orange", "seeds": [1070460, 1070461]}
+{"prompt_id": "b0097", "prompt": "an owl", "seeds": [1070470, 1070471, 1070472, 1070473]}
+{"prompt_id": "b0098", "prompt": "a train", "seeds": [1070480, 1070481, 1070482, 1070483]}
+{"prompt_id": "b0099", "prompt": "a cow", "seeds": [1070490, 1070491]}
+{"prompt_id": "b0101", "prompt": "a whale", "seeds": [1070500, 1070501]}
+{"prompt_id": "b0104", "prompt": "a flag", "seeds": [1070510, 1070511]}
+{"prompt_id": "b0107", "prompt": "a wall", "seeds": [1070520, 1070521, 1070522, 1070523]}
+{"prompt_id": "b0109", "prompt": "a giraffe", "seeds": [1070530, 1070531, 1070532, 1070533]}
+{"prompt_id": "b0110", "prompt": "an eagle", "seeds": [1070540, 1070541, 1070542, 1070543]}
+{"prompt_id": "b0111", "prompt": "a kangaroo", "seeds": [1070550, 1070551, 1070552, 1070553]}
+{"prompt_id": "b0112", "prompt": "a canal", "seeds": [1070560, 1070561, 1070562, 1070563]}
+{"prompt_id": "b0114", "prompt": "lily pads", "seeds": [1070570, 1070571, 1070572, 1070573]}
+{"prompt_id": "b0116", "prompt": "a house", "seeds": [1070580, 1070581, 1070582, 1070583]}
+{"prompt_id": "b0119", "prompt": "a circle", "seeds": [1070590, 1070591, 1070592, 1070593]}
+{"prompt_id": "b0120", "prompt": "a red circle", "seeds": [1070600, 1070601, 1070602, 1070603]}
+{"prompt_id": "b0121", "prompt": "a box", "seeds": [1070610, 1070611]}
+{"prompt_id": "b0122", "prompt": "a yellow box", "seeds": [1070620, 1070621, 1070622, 1070623]}
+{"prompt_id": "b0123", "prompt": "a red box", "seeds": [1070630, 1070631, 1070632, 1070633]}
+{"prompt_id": "b0124", "prompt": "a sphere", "seeds": [1070640, 1070641, 1070642, 1070643]}
+{"prompt_id": "b0128", "prompt": "a horse", "seeds": [1070650, 1070651, 1070652, 1070653]}
+{"prompt_id": "b0129", "prompt": "a pumpkin", "seeds": [1070660, 1070661, 1070662, 1070663]}
+{"prompt_id": "b0130", "prompt": "a sword", "seeds": [1070670, 1070671, 1070672, 1070673]}
+{"prompt_id": "b0131", "prompt": "a statue", "seeds": [1070680, 1070681, 1070682, 1070683]}
+{"prompt_id": "b0133", "prompt": "a circular logo", "seeds": [1070690, 1070691, 1070692, 1070693]}
+{"prompt_id": "b0137", "prompt": "a hammer", "seeds": [1070700, 1070701, 1070702, 1070703]}
+{"prompt_id": "b0139", "prompt": "a handsaw", "seeds": [1070710, 1070711, 1070712, 1070713]}
+{"prompt_id": "b0143", "prompt": "an avocado", "seeds": [1070720, 1070721, 1070722, 1070723]}
+{"prompt_id": "b0144", "prompt": "a kitchen", "seeds": [1070730, 1070731, 1070732, 1070733]}
+{"prompt_id": "b0146", "prompt": "a coffee maker", "seeds": [1070740, 1070741, 1070742, 1070743]}
+{"prompt_id": "b0151", "prompt": "a bird", "seeds": [1070750, 1070751, 1070752, 1070753]}
+{"prompt_id": "b0159", "prompt": "a pineapple", "seeds": [1070760, 1070761, 1070762, 1070763]}
+{"prompt_id": "b0163", "prompt": "teacup", "seeds": [1070770, 1070771, 1070772, 1070773]}
+{"prompt_id": "b0165", "prompt": "waterfall", "seeds": [1070780, 1070781, 1070782, 1070783]}
+{"prompt_id": "b0166", "prompt": "a pirate ship", "seeds": [1070790, 1070791]}
+{"prompt_id": "b0167", "prompt": "a dragon", "seeds": [1070800, 1070801, 1070802, 1070803]}
+{"prompt_id": "b0171", "prompt": "a sweatshirt", "seeds": [1070810, 1070811, 1070812, 1070813]}
+{"prompt_id": "b0175", "prompt": "a clock tower", "seeds": [1070820, 1070821, 1070822, 1070823]}
+{"prompt_id": "b0177", "prompt": "a hat", "seeds": [1070830, 1070831, 1070832, 1070833]}
+{"prompt_id": "b0178", "prompt": "sneakers", "seeds": [1070840, 1070841, 1070842, 1070843]}
+{"prompt_id": "b0179", "prompt": "a roast turkey", "seeds": [1070850, 1070851]}
+{"prompt_id": "b0180", "prompt": "a turkey", "seeds": [1070860, 1070861, 1070862, 1070863]}
+{"prompt_id": "b0182", "prompt": "a ladder", "seeds": [1070870, 1070871, 1070872, 1070873]}
+{"prompt_id": "b0189", "prompt": "a ball", "seeds": [1070880, 1070881, 1070882, 1070883]}
+{"prompt_id": "b0190", "prompt": "red balls", "seeds": [1070890, 1070891, 1070892, 1070893]}
+{"prompt_id": "b0191", "prompt": "an ostrich", "seeds": [1070900, 1070901, 1070902, 1070903]}
+{"prompt_id": "b0192", "prompt": "a stone path", "seeds": [1070910, 1070911, 1070912, 1070913]}
+{"prompt_id": "b0194", "prompt": "an F1 race car", "seeds": [1070920, 1070921]}
+{"prompt_id": "b0195", "prompt": "a taxi", "seeds": [1070930, 1070931, 1070932, 1070933]}
+{"prompt_id": "b0196", "prompt": "a road", "seeds": [1070940, 1070941, 1070942, 1070943]}
+{"prompt_id": "b0197", "prompt": "a volcano", "seeds": [1070950, 1070951, 1070952, 1070953]}
+{"prompt_id": "b0199", "prompt": "a living room", "seeds": [1070960, 1070961, 1070962, 1070963]}
+{"prompt_id": "b0201", "prompt": "a tree", "seeds": [1070970, 1070971, 1070972, 1070973]}
+{"prompt_id": "b0202", "prompt": "a dolphin", "seeds": [1070980, 1070981]}
+{"prompt_id": "b0203", "prompt": "a rowboat", "seeds": [1070990, 1070991, 1070992, 1070993]}
+{"prompt_id": "b0204", "prompt": "a crown", "seeds": [1071000, 1071001, 1071002, 1071003]}
+{"prompt_id": "b0206", "prompt": "a key", "seeds": [1071010, 1071011]}
+{"prompt_id": "b0207", "prompt": "a goat", "seeds": [1071020, 1071021]}
+{"prompt_id": "b0208", "prompt": "a chest", "seeds": [1071030, 1071031, 1071032, 1071033]}
+{"prompt_id": "b0216", "prompt": "a tornado", "seeds": [1071040, 1071041, 1071042, 1071043]}
+{"prompt_id": "b0217", "prompt": "a tidal wave", "seeds": [1071050, 1071051, 1071052, 1071053]}
+{"prompt_id": "b0218", "prompt": "a laptop screen", "seeds": [1071060, 1071061, 1071062, 1071063]}
+{"prompt_id": "b0221", "prompt": "a lizard", "seeds": [1071070, 1071071, 1071072, 1071073]}
+{"prompt_id": "b0224", "prompt": "a book", "seeds": [1071080, 1071081]}
+{"prompt_id": "b0231", "prompt": "beer", "seeds": [1071090, 1071091, 1071092, 1071093]}
+{"prompt_id": "b0235", "prompt": "a pickup truck", "seeds": [1071100, 1071101, 1071102, 1071103]}
+{"prompt_id": "b0237", "prompt": "a plant", "seeds": [1071110, 1071111, 1071112, 1071113]}
+{"prompt_id": "b0240", "prompt": "a chemtrail", "seeds": [1071120, 1071121]}
+{"prompt_id": "b0241", "prompt": "a tennis court", "seeds": [1071130, 1071131]}
+{"prompt_id": "b0242", "prompt": "a ceiling fan", "seeds": [1071140, 1071141]}
+{"prompt_id": "b0243", "prompt": "a fire hydrant", "seeds": [1071150, 1071151, 1071152, 1071153]}
+{"prompt_id": "b0247", "prompt": "a musical note", "seeds": [1071160, 1071161]}
+{"prompt_id": "b0249", "prompt": "a tuba", "seeds": [1071170, 1071171]}
+{"prompt_id": "b0254", "prompt": "a painting of black and white", "seeds": [1071180, 1071181, 1071182, 1071183]}
+{"prompt_id": "b0258", "prompt": "a marina", "seeds": [1071190, 1071191]}
+{"prompt_id": "b0259", "prompt": "a team", "seeds": [1071200, 1071201]}
+{"prompt_id": "b0260", "prompt": "a child", "seeds": [1071210, 1071211, 1071212, 1071213]}
+{"prompt_id": "b0263", "prompt": "a girl", "seeds": [1071220, 1071221]}
+{"prompt_id": "b0267", "prompt": "a family", "seeds": [1071230, 1071231, 1071232, 1071233]}
+{"prompt_id": "b0268", "prompt": "a father and a son", "seeds": [1071240, 1071241, 1071242, 1071243]}
+{"prompt_id": "b0269", "prompt": "a portrait of an old man", "seeds": [1071250, 1071251]}
+{"prompt_id": "b0270", "prompt": "a portrait of young girl", "seeds": [1071260, 1071261]}
+{"prompt_id": "b0271", "prompt": "a scientist", "seeds": [1071270, 1071271, 1071272, 1071273]}
+{"prompt_id": "b0272", "prompt": "A dignified beaver wearing glasses, a vest, and colorful neck tie. He stands next to a tall stack of books in a library.", "seeds": [1071280, 1071281, 1071282, 1071283]}
+{"prompt_id": "b0274", "prompt": "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a stump and holding a beer on dark stage.", "seeds": [1071290, 1071291, 1071292, 1071293]}
+{"prompt_id": "b0280", "prompt": "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats.", "seeds": [1071300, 1071301]}
+{"prompt_id": "b0281", "prompt": "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.", "seeds": [1071310, 1071311, 1071312, 1071313]}
+{"prompt_id": "b0282", "prompt": "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pigs. All of the pigs are wearing crowns.", "seeds": [1071320, 1071321, 1071322, 1071323]}
+{"prompt_id": "b0287", "prompt": "A photograph of the inside of a subway train. There are raccoons sitting on the seats. One of them is reading a newspaper. The window shows the city in the background.", "seeds": [1071330, 1071331, 1071332, 1071333]}
+{"prompt_id": "b0312", "prompt": "A penguin wearing aviator goggles and flying confidently next to a bemused eagle. ", "seeds": [1071340, 1071341, 1071342, 1071343]}
+{"prompt_id": "b0320", "prompt": "a blue cow is standing next to a tree with red leaves and yellow fruit. the cow is standing in a field with white flowers. impressionistic painting", "seeds": [1071350, 1071351, 1071352, 1071353]}
+{"prompt_id": "b0328", "prompt": "Greek statue of a man comforting a cat. The cat has a big head. The man looks angry.", "seeds": [1071360, 1071361]}
+{"prompt_id": "b0332", "prompt": "A photo of a hamburger fighting a hot dog in a boxing ring. The hot dog is tired and up against the ropes.", "seeds": [1071370, 1071371]}
+{"prompt_id": "b0333", "prompt": "a blue cow is standing next to a tree with red leaves and yellow fruit. the cow is standing in a field with white flowers. impressionistic painting.", "seeds": [1071380, 1071381, 1071382, 1071383]}
+{"prompt_id": "b0335", "prompt": "Photograph of a wall along a city street with a watercolor mural of foxes in a jazz band.", "seeds": [1071390, 1071391, 1071392, 1071393]}
+{"prompt_id": "b0336", "prompt": "A high resolution photo of a donkey in a clown costume giving a lecture at the front of a lecture hall. The blackboard has mathematical equations on it. There are many students in the lecture hall.", "seeds": [1071400, 1071401]}
+{"prompt_id": "b0337", "prompt": "A black dog sitting on a wooden chair. A white cat with black ears is standing up with its paws on the chair.", "seeds": [1071410, 1071411, 1071412, 1071413]}
+{"prompt_id": "b0341", "prompt": "an invisible man wearing horn-rimmed glasses and a pearl bead necklase while looking at his phone", "seeds": [1071420, 1071421]}
+{"prompt_id": "b0343", "prompt": "a white rabbit in blue jogging clothes doubled over in pain while a turtle wearing a red tank top dashes confidently through the finish line", "seeds": [1071430, 1071431, 1071432, 1071433]}
+{"prompt_id": "b0345", "prompt": "a photograph of a fiddle next to a basketball on a ping pong table", "seeds": [1071440, 1071441, 1071442, 1071443]}
+{"prompt_id": "b0346", "prompt": "a racoon detective using a microscope while riding in a train", "seeds": [1071450, 1071451, 1071452, 1071453]}
+{"prompt_id": "b0348", "prompt": "a cream-colored labradoodle wearing glasses and black beret teaching calculus at a blackboard", "seeds": [1071460, 1071461, 1071462, 1071463]}
+{"prompt_id": "b0358", "prompt": "Oil-on-canvas painting of a blue night sky with roiling energy. A fuzzy and bright yellow crescent moon shining at the top. Below the exploding yellow stars and radiating swirls of blue, a distant village sits quietly on the right. Connecting earth and sky is a flame-like cypress tree with curling and swaying branches on the left. A church spire rises as a beacon over rolling blue hills", "seeds": [1071470, 1071471, 1071472, 1071473]}
+{"prompt_id": "b0359", "prompt": "Painting of a panic-stricken creature, simultaneously corpselike and reminiscent of a sperm or fetus, whose contours are echoed in the swirling lines of the blood-red sky", "seeds": [1071480, 1071481, 1071482, 1071483]}
+{"prompt_id": "b0361", "prompt": "a white bird in front of a dinosaur standing by some trees", "seeds": [1071490, 1071491]}
+{"prompt_id": "b0362", "prompt": "Snow mountain and tree reflection in the lake", "seeds": [1071500, 1071501, 1071502, 1071503]}
+{"prompt_id": "b0363", "prompt": "a white robot, a red robot and a black robot standing together", "seeds": [1071510, 1071511, 1071512, 1071513]}
+{"prompt_id": "b0367", "prompt": "a glass of orange juice to the right of a plate with buttered toast on it", "seeds": [1071520, 1071521, 1071522, 1071523]}
+{"prompt_id": "b0373", "prompt": "a tall man stooping down to enter a low red sports car", "seeds": [1071530, 1071531, 1071532, 1071533]}
+{"prompt_id": "b0374", "prompt": "a black dog jumping up to hug a woman wearing a red sweater", "seeds": [1071540, 1071541, 1071542, 1071543]}
+{"prompt_id": "b0375", "prompt": "a man and a woman standing in the back up an old pickup truck", "seeds": [1071550, 1071551, 1071552, 1071553]}
+{"prompt_id": "b0376", "prompt": "a boy sitting on the shoulders of a woman who is wearing an elegant dress", "seeds": [1071560, 1071561, 1071562, 1071563]}
+{"prompt_id": "b0379", "prompt": "a young woman with glasses reading a thick book at a mahogany desk", "seeds": [1071570, 1071571, 1071572, 1071573]}
+{"prompt_id": "b0384", "prompt": "a man eating a glazed donut and a woman eating a chocolate cake", "seeds": [1071580, 1071581, 1071582, 1071583]}
+{"prompt_id": "b0390", "prompt": "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a lily pad", "seeds": [1071590, 1071591, 1071592, 1071593]}
+{"prompt_id": "b0391", "prompt": "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a boulder", "seeds": [1071600, 1071601]}
+{"prompt_id": "b0392", "prompt": "A punk rock frog in a studded leather jacket shouting into a microphone while standing on a stump", "seeds": [1071610, 1071611, 1071612, 1071613]}
+{"prompt_id": "b0394", "prompt": "A punk rock frog in a studded leather jacket shouting into a microphone while standing on a boulder", "seeds": [1071620, 1071621]}
+{"prompt_id": "b0395", "prompt": "A punk rock platstumppus in a studded leather jacket shouting into a microphone while standing on a stump", "seeds": [1071630, 1071631, 1071632, 1071633]}
+{"prompt_id": "b0397", "prompt": "A punk rock platypus in a studded leather jacket shouting into a microphone while standing on a boulder", "seeds": [1071640, 1071641, 1071642, 1071643]}
+{"prompt_id": "b0409", "prompt": "A smiling sloth wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book.", "seeds": [1071650, 1071651, 1071652, 1071653]}
+{"prompt_id": "b0410", "prompt": "A smiling sloth wearing a leather jacket, a cowboy hat and a kilt.", "seeds": [1071660, 1071661, 1071662, 1071663]}
+{"prompt_id": "b0426", "prompt": "black bearded dog with an injured leg wearing a cone", "seeds": [1071670, 1071671, 1071672, 1071673]}
+{"prompt_id": "b0427", "prompt": "brown white and black white guinea pigs eating parsley handed to them", "seeds": [1071680, 1071681, 1071682, 1071683]}
+{"prompt_id": "b0429", "prompt": "a high-quality photograph of an armadillo playing a bagpipe while standing on one leg", "seeds": [1071690, 1071691, 1071692, 1071693]}
+{"prompt_id": "b0435", "prompt": "a handpalm with leaves growing from it", "seeds": [1071700, 1071701, 1071702, 1071703]}
+{"prompt_id": "b0443", "prompt": "a capybara sitting in a field", "seeds": [1071710, 1071711, 1071712, 1071713]}
+{"prompt_id": "b0444", "prompt": "a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants", "seeds": [1071720, 1071721, 1071722, 1071723]}
+{"prompt_id": "b0445", "prompt": "a collection of glasses is sitting on a table", "seeds": [1071730, 1071731, 1071732, 1071733]}
+{"prompt_id": "b0448", "prompt": "an ornate, high-backed mahogany chair with a red cushion", "seeds": [1071740, 1071741, 1071742, 1071743]}
+{"prompt_id": "b0452", "prompt": "robots meditating in a vipassana retreat", "seeds": [1071750, 1071751]}
+{"prompt_id": "b0458", "prompt": "a cat sitting on a stairway railing", "seeds": [1071760, 1071761, 1071762, 1071763]}
+{"prompt_id": "b0460", "prompt": "a large white yacht in a calm bay on a sunny day", "seeds": [1071770, 1071771, 1071772, 1071773]}
+{"prompt_id": "b0467", "prompt": "a tall horse next to a red car", "seeds": [1071780, 1071781, 1071782, 1071783]}
+{"prompt_id": "b0468", "prompt": "an owl standing on a wire", "seeds": [1071790, 1071791]}
+{"prompt_id": "b0472", "prompt": "a steam locomotive speeding through a desert", "seeds": [1071800, 1071801]}
+{"prompt_id": "b0473", "prompt": "a submarine floating past a shark", "seeds": [1071810, 1071811, 1071812, 1071813]}
+{"prompt_id": "b0477", "prompt": "an owl on top of an elephant's back", "seeds": [1071820, 1071821, 1071822, 1071823]}
+{"prompt_id": "b0478", "prompt": "an eagle swooping down to catch a mouse", "seeds": [1071830, 1071831]}
+{"prompt_id": "b0479", "prompt": "an owl with its wings spread out swooping over a tree", "seeds": [1071840, 1071841, 1071842, 1071843]}
+{"prompt_id": "b0482", "prompt": "a cityscape at night with a full moon", "seeds": [1071850, 1071851]}
+{"prompt_id": "b0483", "prompt": "an owl gripping a squirrel in its talons", "seeds": [1071860, 1071861, 1071862, 1071863]}
+{"prompt_id": "b0485", "prompt": "an old-fashioned cocktail next to a napkin", "seeds": [1071870, 1071871]}
+{"prompt_id": "b0490", "prompt": "a bird and its reflection in a fountain", "seeds": [1071880, 1071881, 1071882, 1071883]}
+{"prompt_id": "b0494", "prompt": "a sunken ship at the bottom of the ocean", "seeds": [1071890, 1071891, 1071892, 1071893]}
+{"prompt_id": "b0495", "prompt": "a sunken submarine at the bottom of the ocean", "seeds": [1071900, 1071901]}
+{"prompt_id": "b0500", "prompt": "a stop sign with a large tree behind it", "seeds": [1071910, 1071911, 1071912, 1071913]}
+{"prompt_id": "b0501", "prompt": "a stop sign knocked over on a sidewalk", "seeds": [1071920, 1071921, 1071922, 1071923]}
+{"prompt_id": "b0502", "prompt": "teacups surounding a kettle", "seeds": [1071930, 1071931, 1071932, 1071933]}
+{"prompt_id": "b0503", "prompt": "a dragon breathing fire", "seeds": [1071940, 1071941, 1071942, 1071943]}
+{"prompt_id": "b0505", "prompt": "a dragon breathing fire onto a knight", "seeds": [1071950, 1071951, 1071952, 1071953]}
+{"prompt_id": "b0508", "prompt": "a teddy bear to the right of a toy car", "seeds": [1071960, 1071961, 1071962, 1071963]}
+{"prompt_id": "b0512", "prompt": "a half empty bottle of red wine", "seeds": [1071970, 1071971, 1071972, 1071973]}
+{"prompt_id": "b0513", "prompt": "a wine bottle with a lit candle stuck in its spout", "seeds": [1071980, 1071981, 1071982, 1071983]}
+{"prompt_id": "b0516", "prompt": "milk pouring into a large glass", "seeds": [1071990, 1071991, 1071992, 1071993]}
+{"prompt_id": "b0517", "prompt": "milk pouring from a glass into a bowl", "seeds": [1072000, 1072001, 1072002, 1072003]}
+{"prompt_id": "b0518", "prompt": "matching socks with cute cats on them", "seeds": [1072010, 1072011, 1072012, 1072013]}
+{"prompt_id": "b0520", "prompt": "a wood cabin with a fire pit in front of it", "seeds": [1072020, 1072021]}
+{"prompt_id": "b0525", "prompt": "a roast turkey being taken out of the oven", "seeds": [1072030, 1072031, 1072032, 1072033]}
+{"prompt_id": "b0526", "prompt": "a bamboo ladder propped up against an oak tree", "seeds": [1072040, 1072041, 1072042, 1072043]}
+{"prompt_id": "b0533", "prompt": "a cat's tail showing under a couch", "seeds": [1072050, 1072051, 1072052, 1072053]}
+{"prompt_id": "b0535", "prompt": "a barred owl peeking out from dense tree branches", "seeds": [1072060, 1072061]}
+{"prompt_id": "b0537", "prompt": "a snowy owl standing in a grassy field", "seeds": [1072070, 1072071, 1072072, 1072073]}
+{"prompt_id": "b0538", "prompt": "a stone path leading away from a fountain", "seeds": [1072080, 1072081, 1072082, 1072083]}
+{"prompt_id": "b0539", "prompt": "a wooden deck overlooking a mountain valley", "seeds": [1072090, 1072091]}
+{"prompt_id": "b0541", "prompt": "a tiny dragon landing on a knight's shield", "seeds": [1072100, 1072101, 1072102, 1072103]}
+{"prompt_id": "b0544", "prompt": "a white pawn attacking a black bishop", "seeds": [1072110, 1072111, 1072112, 1072113]}
+{"prompt_id": "b0545", "prompt": "a mountain stream with salmon leaping out of it", "seeds": [1072120, 1072121, 1072122, 1072123]}
+{"prompt_id": "b0547", "prompt": "a stone bust next to an egg and an eggplant", "seeds": [1072130, 1072131, 1072132, 1072133]}
+{"prompt_id": "b0548", "prompt": "scraps of paper drifting in the wind", "seeds": [1072140, 1072141, 1072142, 1072143]}
+{"prompt_id": "b0549", "prompt": "the silhouette of an elephant on the full moon", "seeds": [1072150, 1072151, 1072152, 1072153]}
+{"prompt_id": "b0550", "prompt": "a tree growing out of the middle of an intersection", "seeds": [1072160, 1072161, 1072162, 1072163]}
+{"prompt_id": "b0552", "prompt": "a dolphin jumping over a rowboat", "seeds": [1072170, 1072171, 1072172, 1072173]}
+{"prompt_id": "b0553", "prompt": "a pick-up truck rolling over a grassy field", "seeds": [1072180, 1072181, 1072182, 1072183]}
+{"prompt_id": "b0556", "prompt": "a small garden with an apple tree behind it", "seeds": [1072190, 1072191, 1072192, 1072193]}
+{"prompt_id": "b0557", "prompt": "a old-time car with a large front grille", "seeds": [1072200, 1072201, 1072202, 1072203]}
+{"prompt_id": "b0558", "prompt": "a blue wall with a large framed watercolor painting of a mountain", "seeds": [1072210, 1072211, 1072212, 1072213]}
+{"prompt_id": "b0561", "prompt": "a motorcycle parked in an ornate bank lobby", "seeds": [1072220, 1072221, 1072222, 1072223]}
+{"prompt_id": "b0562", "prompt": "a hot air balloon landing in a corn field", "seeds": [1072230, 1072231, 1072232, 1072233]}
+{"prompt_id": "b0563", "prompt": "a wooden toy horse with a mane made of rope", "seeds": [1072240, 1072241]}
+{"prompt_id": "b0564", "prompt": "a beach with a cruise ship passing by", "seeds": [1072250, 1072251, 1072252, 1072253]}
+{"prompt_id": "b0565", "prompt": "a group of penguins in a snowstorm", "seeds": [1072260, 1072261, 1072262, 1072263]}
+{"prompt_id": "b0567", "prompt": "a full moon peeking through clouds at night", "seeds": [1072270, 1072271, 1072272, 1072273]}
+{"prompt_id": "b0568", "prompt": "a crescent moon viewed between tree branches at night", "seeds": [1072280, 1072281, 1072282, 1072283]}
+{"prompt_id": "b0572", "prompt": "a tidal wave approaching a coastal road", "seeds": [1072290, 1072291, 1072292, 1072293]}
+{"prompt_id": "b0573", "prompt": "an antique car by a beach", "seeds": [1072300, 1072301]}
+{"prompt_id": "b0577", "prompt": "a blue airplane taxiing on a runway with the sun behind it", "seeds": [1072310, 1072311, 1072312, 1072313]}
+{"prompt_id": "b0580", "prompt": "an octopus fleeing and squirting black ink", "seeds": [1072320, 1072321]}
+{"prompt_id": "b0581", "prompt": "a moose by a mountain stream", "seeds": [1072330, 1072331]}
+{"prompt_id": "b0584", "prompt": "a doorknocker shaped like a lion's head", "seeds": [1072340, 1072341, 1072342, 1072343]}
+{"prompt_id": "b0588", "prompt": "a glass of orange juice with an orange peel stuck on the rim", "seeds": [1072350, 1072351, 1072352, 1072353]}
+{"prompt_id": "b0589", "prompt": "a bottle of light beer with a lemon slice wedged in the rim", "seeds": [1072360, 1072361, 1072362, 1072363]}
+{"prompt_id": "b0598", "prompt": "a blue pickup truck with a rhinoceros in its flatbed", "seeds": [1072370, 1072371]}
+{"prompt_id": "b0601", "prompt": "a pickup truck going up a mountain switchback", "seeds": [1072380, 1072381, 1072382, 1072383]}
+{"prompt_id": "b0605", "prompt": "a shoe with a sock draped over it", "seeds": [1072390, 1072391]}
+{"prompt_id": "b0606", "prompt": "a plant growing on the side of a brick wall", "seeds": [1072400, 1072401, 1072402, 1072403]}
+{"prompt_id": "b0608", "prompt": "a cow eating a green leafy plant", "seeds": [1072410, 1072411, 1072412, 1072413]}
+{"prompt_id": "b0609", "prompt": "a bundle of blue and yellow flowers in a vase", "seeds": [1072420, 1072421]}
+{"prompt_id": "b0612", "prompt": "a yellow diamond-shaped sign with a turtle silhouette", "seeds": [1072430, 1072431, 1072432, 1072433]}
+{"prompt_id": "b0613", "prompt": "a yellow diamond-shaped sign with a puma silhouette", "seeds": [1072440, 1072441, 1072442, 1072443]}
+{"prompt_id": "b0614", "prompt": "a yellow diamond-shaped sign with a wooly mammoth silhouette", "seeds": [1072450, 1072451, 1072452, 1072453]}
+{"prompt_id": "b0616", "prompt": "a pair of headphones on a guitar", "seeds": [1072460, 1072461, 1072462, 1072463]}
+{"prompt_id": "b0618", "prompt": "a pair of headphones dangling from a tree branch", "seeds": [1072470, 1072471, 1072472, 1072473]}
+{"prompt_id": "b0619", "prompt": "a car's wheel crushing a pair of headphones", "seeds": [1072480, 1072481]}
+{"prompt_id": "b0620", "prompt": "a chemtrail passing between two clouds", "seeds": [1072490, 1072491, 1072492, 1072493]}
+{"prompt_id": "b0623", "prompt": "a tennis court that is very wet from lots of rain", "seeds": [1072500, 1072501, 1072502, 1072503]}
+{"prompt_id": "b0624", "prompt": "a rocking chair next to the net of a tennis court", "seeds": [1072510, 1072511, 1072512, 1072513]}
+{"prompt_id": "b0625", "prompt": "a ceiling fan with an ornate light fixture", "seeds": [1072520, 1072521, 1072522, 1072523]}
+{"prompt_id": "b0626", "prompt": "red and yellow balloons hanging from a ceiling fan", "seeds": [1072530, 1072531]}
+{"prompt_id": "b0628", "prompt": "a harp with a carved eagle figure at the top", "seeds": [1072540, 1072541]}
+{"prompt_id": "b0629", "prompt": "a tuba with red flowers protruding from its bell", "seeds": [1072550, 1072551, 1072552, 1072553]}
+{"prompt_id": "b0630", "prompt": "an elephant using its trunk to blow into a tuba", "seeds": [1072560, 1072561, 1072562, 1072563]}
+{"prompt_id": "b0634", "prompt": "a windmill farm next to a country road", "seeds": [1072570, 1072571, 1072572, 1072573]}
+{"prompt_id": "b0641", "prompt": "a painting of black and white with a red flower in the right corner", "seeds": [1072580, 1072581, 1072582, 1072583]}
+{"prompt_id": "b0649", "prompt": "a volcano exploding next to a marina", "seeds": [1072590, 1072591, 1072592, 1072593]}
+{"prompt_id": "b0654", "prompt": "a smiling man with wavy brown hair and trimmed beard", "seeds": [1072600, 1072601, 1072602, 1072603]}
+{"prompt_id": "b0655", "prompt": "a woman with long black hair and dark skin", "seeds": [1072610, 1072611, 1072612, 1072613]}
+{"prompt_id": "b0658", "prompt": "an elderly woman with straight hair and metal-rimmed glasses", "seeds": [1072620, 1072621, 1072622, 1072623]}
+{"prompt_id": "b0659", "prompt": "a man wearing sunglasses and business suit", "seeds": [1072630, 1072631, 1072632, 1072633]}
+{"prompt_id": "b0660", "prompt": "a girl with long curly blonde hair and sunglasses", "seeds": [1072640, 1072641, 1072642, 1072643]}
+{"prompt_id": "b0662", "prompt": "a woman with tan skin in blue jeans and yellow shirt", "seeds": [1072650, 1072651, 1072652, 1072653]}
+{"prompt_id": "b0664", "prompt": "a group of skiers are preparing to walk up a sand dune", "seeds": [1072660, 1072661]}
+{"prompt_id": "b0665", "prompt": "a child eating a birthday cake near some palm trees", "seeds": [1072670, 1072671, 1072672, 1072673]}
+{"prompt_id": "b0671", "prompt": "a man reading a book with a prism on its cover", "seeds": [1072680, 1072681, 1072682, 1072683]}
+{"prompt_id": "b0673", "prompt": "a cricketer standing next to a wicket", "seeds": [1072690, 1072691]}
+{"prompt_id": "b0681", "prompt": "a girl riding an ostrich", "seeds": [1072700, 1072701, 1072702, 1072703]}
+{"prompt_id": "b0682", "prompt": "a river with people swimming in it as a boat goes by", "seeds": [1072710, 1072711, 1072712, 1072713]}
+{"prompt_id": "b0687", "prompt": "people packed on a double-decker bus", "seeds": [1072720, 1072721, 1072722, 1072723]}
+{"prompt_id": "b0688", "prompt": "a man riding a camel on the beach", "seeds": [1072730, 1072731, 1072732, 1072733]}
+{"prompt_id": "b0689", "prompt": "a woman singing into a microphone", "seeds": [1072740, 1072741, 1072742, 1072743]}
+{"prompt_id": "b0690", "prompt": "a child unraveling a roll of toilet paper", "seeds": [1072750, 1072751, 1072752, 1072753]}
+{"prompt_id": "b0691", "prompt": "a girl examining an ammonite fossil", "seeds": [1072760, 1072761, 1072762, 1072763]}
+{"prompt_id": "b0694", "prompt": "a man sleeping in a hammock", "seeds": [1072770, 1072771]}
+{"prompt_id": "b0699", "prompt": "A tornado made of sharks crashing into a skyscraper. painting in the style of watercolor.", "seeds": [1072780, 1072781]}
+{"prompt_id": "b0704", "prompt": "A tornado made of bees crashing into a skyscraper. painting in the style of abstract cubism.", "seeds": [1072790, 1072791]}
+{"prompt_id": "b0706", "prompt": "A television made of water that displays an image of a cityscape at night.", "seeds": [1072800, 1072801]}
+{"prompt_id": "b0708", "prompt": "A shiny robot wearing a race car suit and black visor stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. comic book illustration.", "seeds": [1072810, 1072811, 1072812, 1072813]}
+{"prompt_id": "b0709", "prompt": "A horse sitting on an astronaut's shoulders.", "seeds": [1072820, 1072821]}
+{"prompt_id": "b0713", "prompt": "A giant cobra snake made from corn", "seeds": [1072830, 1072831]}
+{"prompt_id": "b0714", "prompt": "A giant cobra snake made from sushi", "seeds": [1072840, 1072841]}
+{"prompt_id": "b0715", "prompt": "A giant cobra snake made from pancakes", "seeds": [1072850, 1072851]}
+{"prompt_id": "b0717", "prompt": "A photo of an astronaut riding a horse in the forest. There is a river in front of them with water lilies.", "seeds": [1072860, 1072861, 1072862, 1072863]}
+{"prompt_id": "b0719", "prompt": "a massive robot with a coffee cup head. it is standing in the street with one foot smashing a car.", "seeds": [1072870, 1072871, 1072872, 1072873]}
+{"prompt_id": "b0721", "prompt": "A bowl of soup that looks like a monster knitted out of wool", "seeds": [1072880, 1072881, 1072882, 1072883]}
+{"prompt_id": "b0722", "prompt": "A bowl of soup that looks like a monster made out of plasticine", "seeds": [1072890, 1072891, 1072892, 1072893]}
+{"prompt_id": "b0727", "prompt": "A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle", "seeds": [1072900, 1072901]}
+{"prompt_id": "b0728", "prompt": "A city in 4-dimensional space-time", "seeds": [1072910, 1072911, 1072912, 1072913]}
+{"prompt_id": "b0729", "prompt": "A high resolution photo of a rat working out in a gym.", "seeds": [1072920, 1072921, 1072922, 1072923]}
+{"prompt_id": "b0730", "prompt": "A high resolution photo of a chicken working out in a gym.", "seeds": [1072930, 1072931, 1072932, 1072933]}
+{"prompt_id": "b0731", "prompt": "a dump truck filled with soccer balls scuba diving in a coral reef.", "seeds": [1072940, 1072941, 1072942, 1072943]}
+{"prompt_id": "b0734", "prompt": "A high resolution photo of a large bowl of ramen. There are several origami boats in the ramen of different colors.", "seeds": [1072950, 1072951, 1072952, 1072953]}
+{"prompt_id": "b0735", "prompt": "an elf drinking orange juice through a straw of a giant orange next to a squirrel and an owl watching from above", "seeds": [1072960, 1072961, 1072962, 1072963]}
+{"prompt_id": "b0737", "prompt": "A photo of an astronaut riding a horse in the forest.", "seeds": [1072970, 1072971, 1072972, 1072973]}
+{"prompt_id": "b0740", "prompt": "a bike rack with some bike locks attached to it but no bicycles", "seeds": [1072980, 1072981, 1072982, 1072983]}
+{"prompt_id": "b0742", "prompt": "An oil painting of a two-story house lifting off the ground like a rocket.", "seeds": [1072990, 1072991, 1072992, 1072993]}
+{"prompt_id": "b0743", "prompt": "a portrait of a postal worker who has forgotten their mailbag", "seeds": [1073000, 1073001, 1073002, 1073003]}
+{"prompt_id": "b0749", "prompt": "Dogs playing poker", "seeds": [1073010, 1073011, 1073012, 1073013]}
+{"prompt_id": "b0751", "prompt": "Dogs sitting around a poker table with beer bottles and chips. Their hands are holding cards.", "seeds": [1073020, 1073021, 1073022, 1073023]}
+{"prompt_id": "b0753", "prompt": "an espresso machine that makes coffee from human souls", "seeds": [1073030, 1073031, 1073032, 1073033]}
+{"prompt_id": "b0754", "prompt": "panda mad scientist", "seeds": [1073040, 1073041, 1073042, 1073043]}
+{"prompt_id": "b0755", "prompt": "a snail made of harp", "seeds": [1073050, 1073051, 1073052, 1073053]}
+{"prompt_id": "b0756", "prompt": "a giraffe made of turtle", "seeds": [1073060, 1073061, 1073062, 1073063]}
+{"prompt_id": "b0758", "prompt": "a cube made of porcupine", "seeds": [1073070, 1073071, 1073072, 1073073]}
+{"prompt_id": "b0759", "prompt": "a watermelon chair", "seeds": [1073080, 1073081, 1073082, 1073083]}
+{"prompt_id": "b0762", "prompt": "a hedgehog using a calculator", "seeds": [1073090, 1073091, 1073092, 1073093]}
+{"prompt_id": "b0763", "prompt": "a cat playing checkers", "seeds": [1073100, 1073101]}
+{"prompt_id": "b0764", "prompt": "a hamster dragon", "seeds": [1073110, 1073111]}
+{"prompt_id": "b0765", "prompt": "a futuristic city", "seeds": [1073120, 1073121, 1073122, 1073123]}
+{"prompt_id": "b0767", "prompt": "a clock with no hands", "seeds": [1073130, 1073131, 1073132, 1073133]}
+{"prompt_id": "b0769", "prompt": "a chimpanzee sitting on a wooden bench", "seeds": [1073140, 1073141, 1073142, 1073143]}
+{"prompt_id": "b0770", "prompt": "a smiling banana wearing a bandana", "seeds": [1073150, 1073151]}
+{"prompt_id": "b0772", "prompt": "a cat drinking a pint of beer", "seeds": [1073160, 1073161, 1073162, 1073163]}
+{"prompt_id": "b0773", "prompt": "a train going to the moon", "seeds": [1073170, 1073171, 1073172, 1073173]}
+{"prompt_id": "b0775", "prompt": "a cow jumping over the moon", "seeds": [1073180, 1073181, 1073182, 1073183]}
+{"prompt_id": "b0776", "prompt": "a cat sitting in a car seat", "seeds": [1073190, 1073191]}
+{"prompt_id": "b0778", "prompt": "two cats doing research", "seeds": [1073200, 1073201, 1073202, 1073203]}
+{"prompt_id": "b0779", "prompt": "a red train is coming down the beach", "seeds": [1073210, 1073211, 1073212, 1073213]}
+{"prompt_id": "b0781", "prompt": "a giraffe with a funny face", "seeds": [1073220, 1073221, 1073222, 1073223]}
+{"prompt_id": "b0782", "prompt": "a peaceful lakeside landscape with migrating herd of sauropods", "seeds": [1073230, 1073231, 1073232, 1073233]}
+{"prompt_id": "b0785", "prompt": "a cat chasing a horse", "seeds": [1073240, 1073241, 1073242, 1073243]}
+{"prompt_id": "b0787", "prompt": "a cat with four eyes", "seeds": [1073250, 1073251, 1073252, 1073253]}
+{"prompt_id": "b0788", "prompt": "a sword slicing through a loaf of bread", "seeds": [1073260, 1073261]}
+{"prompt_id": "b0791", "prompt": "a pig face with an eye patch", "seeds": [1073270, 1073271, 1073272, 1073273]}
+{"prompt_id": "b0797", "prompt": "a zebra with alternating blue and red stripes", "seeds": [1073280, 1073281, 1073282, 1073283]}
+{"prompt_id": "b0799", "prompt": "a tiger wearing a tuxedo", "seeds": [1073290, 1073291, 1073292, 1073293]}
+{"prompt_id": "b0801", "prompt": "a koi fish flying in the sky", "seeds": [1073300, 1073301, 1073302, 1073303]}
+{"prompt_id": "b0802", "prompt": "a pineapple surfing on a wave", "seeds": [1073310, 1073311, 1073312, 1073313]}
+{"prompt_id": "b0804", "prompt": "blue apples on a tree with yellow leaves", "seeds": [1073320, 1073321]}
+{"prompt_id": "b0805", "prompt": "square blue apples on a tree with circular yellow leaves", "seeds": [1073330, 1073331, 1073332, 1073333]}
+{"prompt_id": "b0806", "prompt": "square red apples on a tree with circular green leaves", "seeds": [1073340, 1073341, 1073342, 1073343]}
+{"prompt_id": "b0807", "prompt": "a pirate ship landing on the moon", "seeds": [1073350, 1073351, 1073352, 1073353]}
+{"prompt_id": "b0810", "prompt": "a panda bear with aviator glasses on its head", "seeds": [1073360, 1073361, 1073362, 1073363]}
+{"prompt_id": "b0811", "prompt": "a nerdy bear wearing glasses and a bowtie", "seeds": [1073370, 1073371, 1073372, 1073373]}
+{"prompt_id": "b0813", "prompt": "a tree with leaves that look like purple balloons", "seeds": [1073380, 1073381, 1073382, 1073383]}
+{"prompt_id": "b0814", "prompt": "a pony with a shooting star on its flank", "seeds": [1073390, 1073391]}
+{"prompt_id": "b0816", "prompt": "the moon with a smiling face", "seeds": [1073400, 1073401]}
+{"prompt_id": "b0819", "prompt": "a bicycle wheel that is made of red yarn", "seeds": [1073410, 1073411]}
+{"prompt_id": "b0827", "prompt": "a pickup truck missing its wheels", "seeds": [1073420, 1073421]}
+{"prompt_id": "b0831", "prompt": "a piano tumbling down a hill", "seeds": [1073430, 1073431, 1073432, 1073433]}
+{"prompt_id": "b0833", "prompt": "a tuba made of flower petals", "seeds": [1073440, 1073441, 1073442, 1073443]}
+{"prompt_id": "b0843", "prompt": "a person with arms like a tree branch", "seeds": [1073450, 1073451, 1073452, 1073453]}
+{"prompt_id": "b0846", "prompt": "a square with an angry face", "seeds": [1073460, 1073461, 1073462, 1073463]}
+{"prompt_id": "b0849", "prompt": "a classroom without any students", "seeds": [1073470, 1073471, 1073472, 1073473]}
+{"prompt_id": "b0850", "prompt": "a bookshelf without any books on it", "seeds": [1073480, 1073481, 1073482, 1073483]}
+{"prompt_id": "b0852", "prompt": "a closet without clothes", "seeds": [1073490, 1073491, 1073492, 1073493]}
+{"prompt_id": "b0853", "prompt": "a plate that has no bananas on it. there is a glass without orange juice next to it.", "seeds": [1073500, 1073501, 1073502, 1073503]}
+{"prompt_id": "b0854", "prompt": "A bird gives an apple to a squirrel", "seeds": [1073510, 1073511, 1073512, 1073513]}
+{"prompt_id": "b0856", "prompt": "A dog gives an apple to a squirrel", "seeds": [1073520, 1073521, 1073522, 1073523]}
+{"prompt_id": "b0857", "prompt": "The sculpture rolled off the shelf because it wasn't level", "seeds": [1073530, 1073531, 1073532, 1073533]}
+{"prompt_id": "b0859", "prompt": "The large ball crashed right through the table because it was made of styrofoam", "seeds": [1073540, 1073541]}
+{"prompt_id": "b0860", "prompt": "The large ball crashed right through the table because it was made of steel", "seeds": [1073550, 1073551]}
+{"prompt_id": "b0862", "prompt": "The trophy doesn't fit into the brown suitcase because it's too large", "seeds": [1073560, 1073561, 1073562, 1073563]}
+{"prompt_id": "b0865", "prompt": "To a squirrel, a dog gives an apple.", "seeds": [1073570, 1073571, 1073572, 1073573]}
+{"prompt_id": "b0866", "prompt": "A man gives a woman a laptop and a boy a book.", "seeds": [1073580, 1073581]}
+{"prompt_id": "b0868", "prompt": "A man sips a latte and a woman a beer.", "seeds": [1073590, 1073591]}
+{"prompt_id": "b0869", "prompt": "A rabbit checks its watch, and so does a gecko.", "seeds": [1073600, 1073601, 1073602, 1073603]}
+{"prompt_id": "b0872", "prompt": "The mouse the cat watches is jumping in the air.", "seeds": [1073610, 1073611, 1073612, 1073613]}
+{"prompt_id": "b0873", "prompt": "Four deer surrounding a moose.", "seeds": [1073620, 1073621, 1073622, 1073623]}
+{"prompt_id": "b0875", "prompt": "Incomprehensibilities", "seeds": [1073630, 1073631]}
+{"prompt_id": "b0877", "prompt": "a large stone pedestal without a statue of a horse on it", "seeds": [1073640, 1073641]}
+{"prompt_id": "b0879", "prompt": "a black dog sitting between a bush and a pair of green pants standing up with nobody inside them", "seeds": [1073650, 1073651]}
+{"prompt_id": "b0882", "prompt": "We painted the wall with cracks.", "seeds": [1073660, 1073661, 1073662, 1073663]}
+{"prompt_id": "b0885", "prompt": "The man who whistles tunes pianos.", "seeds": [1073670, 1073671, 1073672, 1073673]}
+{"prompt_id": "b0886", "prompt": "One morning I chased an elephant in my pajamas", "seeds": [1073680, 1073681, 1073682, 1073683]}
+{"prompt_id": "b0895", "prompt": "several lily pads without frogs", "seeds": [1073690, 1073691, 1073692, 1073693]}
+{"prompt_id": "b0899", "prompt": "a fish without eyes", "seeds": [1073700, 1073701, 1073702, 1073703]}
+{"prompt_id": "b0901", "prompt": "a horse without a rider", "seeds": [1073710, 1073711, 1073712, 1073713]}
+{"prompt_id": "b0902", "prompt": "a banana without its peel", "seeds": [1073720, 1073721, 1073722, 1073723]}
+{"prompt_id": "b0903", "prompt": "a bat landing on a baseball bat", "seeds": [1073730, 1073731, 1073732, 1073733]}
+{"prompt_id": "b0906", "prompt": "a harp without any strings", "seeds": [1073740, 1073741, 1073742, 1073743]}
+{"prompt_id": "b0908", "prompt": "Zoomed out view of a giraffe and a zebra in the middle of a field covered with colorful flowers", "seeds": [1073750, 1073751, 1073752, 1073753]}
+{"prompt_id": "b0922", "prompt": "A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.", "seeds": [1073760, 1073761]}
+{"prompt_id": "b0923", "prompt": "A close-up of two beetles wearing karate uniforms and fighting, jumping over a waterfall.", "seeds": [1073770, 1073771, 1073772, 1073773]}
+{"prompt_id": "b0927", "prompt": "view of a giraffe and a zebra in the middle of a field", "seeds": [1073780, 1073781, 1073782, 1073783]}
+{"prompt_id": "b0930", "prompt": "Saturn rises on the horizon.", "seeds": [1073790, 1073791, 1073792, 1073793]}
+{"prompt_id": "b0931", "prompt": "Mars rises on the horizon.", "seeds": [1073800, 1073801]}
+{"prompt_id": "b0937", "prompt": "view from below of a tall white ladder with just one rung leaning up against a yellow brick wall", "seeds": [1073810, 1073811, 1073812, 1073813]}
+{"prompt_id": "b0942", "prompt": "a macro photograph of brain coral", "seeds": [1073820, 1073821, 1073822, 1073823]}
+{"prompt_id": "b0943", "prompt": "a cross-section view of a walnut", "seeds": [1073830, 1073831, 1073832, 1073833]}
+{"prompt_id": "b0944", "prompt": "an extreme close-up view of a capybara sitting in a field", "seeds": [1073840, 1073841, 1073842, 1073843]}
+{"prompt_id": "b0946", "prompt": "a pig face", "seeds": [1073850, 1073851, 1073852, 1073853]}
+{"prompt_id": "b0947", "prompt": "a close-up of a bloody mary cocktail", "seeds": [1073860, 1073861, 1073862, 1073863]}
+{"prompt_id": "b0949", "prompt": "a close-up of a long-island ice tea cocktail", "seeds": [1073870, 1073871, 1073872, 1073873]}
+{"prompt_id": "b0950", "prompt": "a close-up of a margarita", "seeds": [1073880, 1073881, 1073882, 1073883]}
+{"prompt_id": "b0951", "prompt": "the back of a violin", "seeds": [1073890, 1073891, 1073892, 1073893]}
+{"prompt_id": "b0953", "prompt": "view of a clock tower from below", "seeds": [1073900, 1073901, 1073902, 1073903]}
+{"prompt_id": "b0954", "prompt": "an aerial photo of a carnival at night", "seeds": [1073910, 1073911, 1073912, 1073913]}
+{"prompt_id": "b0955", "prompt": "an aerial photo of a baseball stadium", "seeds": [1073920, 1073921, 1073922, 1073923]}
+{"prompt_id": "b0958", "prompt": "a close-up of an ostrich's face", "seeds": [1073930, 1073931, 1073932, 1073933]}
+{"prompt_id": "b0959", "prompt": "the eyes of an owl", "seeds": [1073940, 1073941]}
+{"prompt_id": "b0961", "prompt": "a top down view of a horse running in a field", "seeds": [1073950, 1073951]}
+{"prompt_id": "b0962", "prompt": "tall buildings seen through a window with rain on it", "seeds": [1073960, 1073961]}
+{"prompt_id": "b0963", "prompt": "trees seen through a car window on a rainy day", "seeds": [1073970, 1073971, 1073972, 1073973]}
+{"prompt_id": "b0975", "prompt": "two people facing each other", "seeds": [1073980, 1073981, 1073982, 1073983]}
+{"prompt_id": "b0981", "prompt": "a pen-and-ink crosshatched drawing of a sphere with dark square on it", "seeds": [1073990, 1073991, 1073992, 1073993]}
+{"prompt_id": "b0982", "prompt": "a metallic blue sphere to the left of a yellow box made of felt", "seeds": [1074000, 1074001, 1074002, 1074003]}
+{"prompt_id": "b0983", "prompt": "a blue wooden pyramid on top of a red plastic box", "seeds": [1074010, 1074011]}
+{"prompt_id": "b0985", "prompt": "A green heart with shadow", "seeds": [1074020, 1074021]}
+{"prompt_id": "b0987", "prompt": "a white flag with a red circle next to a solid blue flag", "seeds": [1074030, 1074031, 1074032, 1074033]}
+{"prompt_id": "b0988", "prompt": "a red circle on top of a blue square", "seeds": [1074040, 1074041]}
+{"prompt_id": "b0990", "prompt": "a red box to the right of a green sphere", "seeds": [1074050, 1074051, 1074052, 1074053]}
+{"prompt_id": "b0991", "prompt": "a red box next to a blue box", "seeds": [1074060, 1074061, 1074062, 1074063]}
+{"prompt_id": "b0993", "prompt": "a large blue box with three small yellow boxes on it", "seeds": [1074070, 1074071]}
+{"prompt_id": "b0997", "prompt": "a black background with a large yellow circle", "seeds": [1074080, 1074081, 1074082, 1074083]}
+{"prompt_id": "b0998", "prompt": "a white background with a large blue circle", "seeds": [1074090, 1074091]}
+{"prompt_id": "b1001", "prompt": "a black background with a large yellow circle and a small red square", "seeds": [1074100, 1074101, 1074102, 1074103]}
+{"prompt_id": "b1006", "prompt": "a large yellow sphere behind a small purple pyramid", "seeds": [1074110, 1074111, 1074112, 1074113]}
+{"prompt_id": "b1007", "prompt": "a metallic blue sphere to the left of a brown cardboard box", "seeds": [1074120, 1074121, 1074122, 1074123]}
+{"prompt_id": "b1009", "prompt": "a red swirl above a black dashed line.", "seeds": [1074130, 1074131, 1074132, 1074133]}
+{"prompt_id": "b1010", "prompt": "a green pepper to the left of a red pepper", "seeds": [1074140, 1074141, 1074142, 1074143]}
+{"prompt_id": "b1013", "prompt": "ten red apples", "seeds": [1074150, 1074151]}
+{"prompt_id": "b1017", "prompt": "a group of not more than five meerkats standing with the sun setting behind them", "seeds": [1074160, 1074161, 1074162, 1074163]}
+{"prompt_id": "b1018", "prompt": "a basketball game between a team of four cats and a team of three dogs", "seeds": [1074170, 1074171, 1074172, 1074173]}
+{"prompt_id": "b1019", "prompt": "the hands of a single person holding a basketball", "seeds": [1074180, 1074181, 1074182, 1074183]}
+{"prompt_id": "b1024", "prompt": "7 dogs sitting around a poker table", "seeds": [1074190, 1074191, 1074192, 1074193]}
+{"prompt_id": "b1025", "prompt": "7 dogs sitting around a poker table, two of which are turning away.", "seeds": [1074200, 1074201, 1074202, 1074203]}
+{"prompt_id": "b1026", "prompt": "300 movie titles", "seeds": [1074210, 1074211, 1074212, 1074213]}
+{"prompt_id": "b1027", "prompt": "a collection of glasses", "seeds": [1074220, 1074221, 1074222, 1074223]}
+{"prompt_id": "b1030", "prompt": "five chairs", "seeds": [1074230, 1074231, 1074232, 1074233]}
+{"prompt_id": "b1034", "prompt": "four owls standing on a telephone wire", "seeds": [1074240, 1074241]}
+{"prompt_id": "b1035", "prompt": "an owl family", "seeds": [1074250, 1074251, 1074252, 1074253]}
+{"prompt_id": "b1036", "prompt": "a comic about an owl family in the forest", "seeds": [1074260, 1074261, 1074262, 1074263]}
+{"prompt_id": "b1037", "prompt": "two cats", "seeds": [1074270, 1074271, 1074272, 1074273]}
+{"prompt_id": "b1038", "prompt": "a comic about two cats doing research", "seeds": [1074280, 1074281, 1074282, 1074283]}
+{"prompt_id": "b1039", "prompt": "three elephants standing on top of each other", "seeds": [1074290, 1074291, 1074292, 1074293]}
+{"prompt_id": "b1045", "prompt": "four teacups surounding a kettle", "seeds": [1074300, 1074301, 1074302, 1074303]}
+{"prompt_id": "b1046", "prompt": "three small yellow boxes", "seeds": [1074310, 1074311, 1074312, 1074313]}
+{"prompt_id": "b1047", "prompt": "bottles", "seeds": [1074320, 1074321, 1074322, 1074323]}
+{"prompt_id": "b1048", "prompt": "two frosted glass bottles", "seeds": [1074330, 1074331, 1074332, 1074333]}
+{"prompt_id": "b1050", "prompt": "three green glass bottles", "seeds": [1074340, 1074341]}
+{"prompt_id": "b1051", "prompt": "four green glass bottles", "seeds": [1074350, 1074351]}
+{"prompt_id": "b1053", "prompt": "three wine bottles", "seeds": [1074360, 1074361, 1074362, 1074363]}
+{"prompt_id": "b1054", "prompt": "four wine bottles", "seeds": [1074370, 1074371, 1074372, 1074373]}
+{"prompt_id": "b1058", "prompt": "a pile of cash on a wooden table", "seeds": [1074380, 1074381, 1074382, 1074383]}
+{"prompt_id": "b1059", "prompt": "a pile of cash on a stone floor", "seeds": [1074390, 1074391, 1074392, 1074393]}
+{"prompt_id": "b1061", "prompt": "two red balls on a table", "seeds": [1074400, 1074401]}
+{"prompt_id": "b1063", "prompt": "five red balls on a table", "seeds": [1074410, 1074411, 1074412, 1074413]}
+{"prompt_id": "b1069", "prompt": "a bookshelf with ten books stacked vertically", "seeds": [1074420, 1074421]}
+{"prompt_id": "b1070", "prompt": "three airplanes parked in a row at a terminal", "seeds": [1074430, 1074431, 1074432, 1074433]}
+{"prompt_id": "b1071", "prompt": "three green peppers", "seeds": [1074440, 1074441, 1074442, 1074443]}
+{"prompt_id": "b1074", "prompt": "three pickup trucks piled on top of each other", "seeds": [1074450, 1074451, 1074452, 1074453]}
+{"prompt_id": "b1078", "prompt": "two chemtrails forming an X in blue sky", "seeds": [1074460, 1074461, 1074462, 1074463]}
+{"prompt_id": "b1079", "prompt": "a tennis court with three yellow cones on it", "seeds": [1074470, 1074471]}
+{"prompt_id": "b1080", "prompt": "a tennis court with tennis balls scattered all over it", "seeds": [1074480, 1074481, 1074482, 1074483]}
+{"prompt_id": "b1085", "prompt": "a field with ten massive modern windmills", "seeds": [1074490, 1074491]}
+{"prompt_id": "b1088", "prompt": "one child on a couch", "seeds": [1074500, 1074501]}
+{"prompt_id": "b1091", "prompt": "a crowd of people watching fireworks", "seeds": [1074510, 1074511, 1074512, 1074513]}
+{"prompt_id": "b1092", "prompt": "a parade with cars and people waving", "seeds": [1074520, 1074521]}
+{"prompt_id": "b1096", "prompt": "a family of four posing on the moon", "seeds": [1074530, 1074531, 1074532, 1074533]}
+{"prompt_id": "b1098", "prompt": "a jungle gym with three kids on it", "seeds": [1074540, 1074541, 1074542, 1074543]}
+{"prompt_id": "b1099", "prompt": "four people riding in a convertible car", "seeds": [1074550, 1074551]}
+{"prompt_id": "b1100", "prompt": "two runners crossing the finish line together", "seeds": [1074560, 1074561, 1074562, 1074563]}
+{"prompt_id": "b1103", "prompt": "Siberian husky playing the piano.", "seeds": [1074570, 1074571, 1074572, 1074573]}
+{"prompt_id": "b1104", "prompt": "A van parked on grass", "seeds": [1074580, 1074581, 1074582, 1074583]}
+{"prompt_id": "b1117", "prompt": "A green heart", "seeds": [1074590, 1074591]}
+{"prompt_id": "b1118", "prompt": "The sunset on the beach is wonderful", "seeds": [1074600, 1074601, 1074602, 1074603]}
+{"prompt_id": "b1121", "prompt": "A movie poster of mountain and sea", "seeds": [1074610, 1074611]}
+{"prompt_id": "b1124", "prompt": "A living area with a television and a table", "seeds": [1074620, 1074621, 1074622, 1074623]}
+{"prompt_id": "b1126", "prompt": "Sunset over the sea", "seeds": [1074630, 1074631, 1074632, 1074633]}
+{"prompt_id": "b1127", "prompt": "A small house in the wilderness", "seeds": [1074640, 1074641, 1074642, 1074643]}
+{"prompt_id": "b1128", "prompt": "Sunset over the skyline of a city", "seeds": [1074650, 1074651]}
+{"prompt_id": "b1129", "prompt": "A heart made of chocolate", "seeds": [1074660, 1074661, 1074662, 1074663]}
+{"prompt_id": "b1131", "prompt": "A heart made of wood", "seeds": [1074670, 1074671, 1074672, 1074673]}
+{"prompt_id": "b1134", "prompt": "robots meditating", "seeds": [1074680, 1074681, 1074682, 1074683]}
+{"prompt_id": "b1135", "prompt": "a robot kicking a soccer ball", "seeds": [1074690, 1074691, 1074692, 1074693]}
+{"prompt_id": "b1136", "prompt": "a cat looking out of a window", "seeds": [1074700, 1074701, 1074702, 1074703]}
+{"prompt_id": "b1139", "prompt": "a cat jumping in the air to catch a bird", "seeds": [1074710, 1074711, 1074712, 1074713]}
+{"prompt_id": "b1140", "prompt": "a cat jumping in the air to get onto a table", "seeds": [1074720, 1074721]}
+{"prompt_id": "b1143", "prompt": "a large white yacht", "seeds": [1074730, 1074731, 1074732, 1074733]}
+{"prompt_id": "b1144", "prompt": "a panda eating bamboo", "seeds": [1074740, 1074741, 1074742, 1074743]}
+{"prompt_id": "b1148", "prompt": "a photo of the food of china", "seeds": [1074750, 1074751, 1074752, 1074753]}
+{"prompt_id": "b1151", "prompt": "a tiger standing by some flowers", "seeds": [1074760, 1074761]}
+{"prompt_id": "b1152", "prompt": "a bench next to a flower pot", "seeds": [1074770, 1074771]}
+{"prompt_id": "b1156", "prompt": "a soccer ball flying over a car", "seeds": [1074780, 1074781, 1074782, 1074783]}
+{"prompt_id": "b1158", "prompt": "beautiful fireworks in the sky", "seeds": [1074790, 1074791]}
+{"prompt_id": "b1159", "prompt": "a subway train", "seeds": [1074800, 1074801, 1074802, 1074803]}
+{"prompt_id": "b1160", "prompt": "a subway train coming out of a tunnel", "seeds": [1074810, 1074811, 1074812, 1074813]}
+{"prompt_id": "b1161", "prompt": "orange jello", "seeds": [1074820, 1074821, 1074822, 1074823]}
+{"prompt_id": "b1162", "prompt": "a yellow t-shirt", "seeds": [1074830, 1074831, 1074832, 1074833]}
+{"prompt_id": "b1163", "prompt": "a blue t-shirt", "seeds": [1074840, 1074841, 1074842, 1074843]}
+{"prompt_id": "b1170", "prompt": "a friendly car in the city", "seeds": [1074850, 1074851, 1074852, 1074853]}
+{"prompt_id": "b1171", "prompt": "an owl family in the forest", "seeds": [1074860, 1074861, 1074862, 1074863]}
+{"prompt_id": "b1172", "prompt": "a kangaroo jumping through the park", "seeds": [1074870, 1074871, 1074872, 1074873]}
+{"prompt_id": "b1178", "prompt": "a house on a mountain", "seeds": [1074880, 1074881]}
+{"prompt_id": "b1179", "prompt": "a photograph of a house on a mountain", "seeds": [1074890, 1074891, 1074892, 1074893]}
+{"prompt_id": "b1187", "prompt": "a cat jumping down from a wall", "seeds": [1074900, 1074901, 1074902, 1074903]}
+{"prompt_id": "b1189", "prompt": "a sword in a stone", "seeds": [1074910, 1074911]}
+{"prompt_id": "b1192", "prompt": "a massive statue in a temple", "seeds": [1074920, 1074921, 1074922, 1074923]}
+{"prompt_id": "b1194", "prompt": "a pig in a field", "seeds": [1074930, 1074931, 1074932, 1074933]}
+{"prompt_id": "b1195", "prompt": "a horse in a field", "seeds": [1074940, 1074941, 1074942, 1074943]}
+{"prompt_id": "b1199", "prompt": "a horse in a forest", "seeds": [1074950, 1074951, 1074952, 1074953]}
+{"prompt_id": "b1205", "prompt": "a power drill on a table", "seeds": [1074960, 1074961]}
+{"prompt_id": "b1206", "prompt": "a bloody mary cocktail", "seeds": [1074970, 1074971, 1074972, 1074973]}
+{"prompt_id": "b1209", "prompt": "a tree surrounded by flowers", "seeds": [1074980, 1074981, 1074982, 1074983]}
+{"prompt_id": "b1211", "prompt": "an avocado on a table", "seeds": [1074990, 1074991, 1074992, 1074993]}
+{"prompt_id": "b1212", "prompt": "a kitchen with a large refrigerator", "seeds": [1075000, 1075001, 1075002, 1075003]}
+{"prompt_id": "b1213", "prompt": "weeds in the cracks of a sidewalk", "seeds": [1075010, 1075011, 1075012, 1075013]}
+{"prompt_id": "b1216", "prompt": "a violin next to an apple", "seeds": [1075020, 1075021, 1075022, 1075023]}
+{"prompt_id": "b1217", "prompt": "a room with two chairs and a painting", "seeds": [1075030, 1075031, 1075032, 1075033]}
+{"prompt_id": "b1219", "prompt": "red apples on a tree with green leaves", "seeds": [1075040, 1075041, 1075042, 1075043]}
+{"prompt_id": "b1220", "prompt": "a stop sign", "seeds": [1075050, 1075051, 1075052, 1075053]}
+{"prompt_id": "b1222", "prompt": "a mountain with a cloud hanging over it", "seeds": [1075060, 1075061, 1075062, 1075063]}
+{"prompt_id": "b1224", "prompt": "wine bottles", "seeds": [1075070, 1075071]}
+{"prompt_id": "b1227", "prompt": "a milk container in a refrigerator", "seeds": [1075080, 1075081, 1075082, 1075083]}
+{"prompt_id": "b1228", "prompt": "a marine iguana crossing the street", "seeds": [1075090, 1075091, 1075092, 1075093]}
+{"prompt_id": "b1229", "prompt": "cash on a stone floor", "seeds": [1075100, 1075101, 1075102, 1075103]}
+{"prompt_id": "b1231", "prompt": "a black baseball hat", "seeds": [1075110, 1075111, 1075112, 1075113]}
+{"prompt_id": "b1235", "prompt": "slices of avocado on a piece of toast", "seeds": [1075120, 1075121, 1075122, 1075123]}
+{"prompt_id": "b1239", "prompt": "an ostrich standing on a couch", "seeds": [1075130, 1075131, 1075132, 1075133]}
+{"prompt_id": "b1243", "prompt": "a volcano erupting near a small town", "seeds": [1075140, 1075141, 1075142, 1075143]}
+{"prompt_id": "b1245", "prompt": "a horse running in a field", "seeds": [1075150, 1075151, 1075152, 1075153]}
+{"prompt_id": "b1248", "prompt": "a compass next to a piece of fruit", "seeds": [1075160, 1075161, 1075162, 1075163]}
+{"prompt_id": "b1250", "prompt": "a tree growing through a fence", "seeds": [1075170, 1075171, 1075172, 1075173]}
+{"prompt_id": "b1254", "prompt": "an ornate jewel-encrusted key", "seeds": [1075180, 1075181, 1075182, 1075183]}
+{"prompt_id": "b1255", "prompt": "a goat wearing headphones", "seeds": [1075190, 1075191]}
+{"prompt_id": "b1260", "prompt": "a squirrell driving a toy car", "seeds": [1075200, 1075201, 1075202, 1075203]}
+{"prompt_id": "b1264", "prompt": "a pair of glasses under a computer monitor", "seeds": [1075210, 1075211, 1075212, 1075213]}
+{"prompt_id": "b1265", "prompt": "a throw rug on a stone floor", "seeds": [1075220, 1075221, 1075222, 1075223]}
+{"prompt_id": "b1267", "prompt": "a moose standing over a fox", "seeds": [1075230, 1075231, 1075232, 1075233]}
+{"prompt_id": "b1271", "prompt": "an airplane taking off of a runway", "seeds": [1075240, 1075241]}
+{"prompt_id": "b1274", "prompt": "a golden doorknocker on a red door", "seeds": [1075250, 1075251, 1075252, 1075253]}
+{"prompt_id": "b1276", "prompt": "a glass of orange juice", "seeds": [1075260, 1075261, 1075262, 1075263]}
+{"prompt_id": "b1277", "prompt": "a green pepper cut in half on a plate", "seeds": [1075270, 1075271]}
+{"prompt_id": "b1286", "prompt": "a plant with small flowers with purple petals", "seeds": [1075280, 1075281, 1075282, 1075283]}
+{"prompt_id": "b1288", "prompt": "a flower with large yellow petals", "seeds": [1075290, 1075291, 1075292, 1075293]}
+{"prompt_id": "b1291", "prompt": "a silver fire hydrant next to a sidewalk", "seeds": [1075300, 1075301, 1075302, 1075303]}
+{"prompt_id": "b1294", "prompt": "a rusty fire hydrant surrounded by dirt", "seeds": [1075310, 1075311, 1075312, 1075313]}
+{"prompt_id": "b1295", "prompt": "a fire hydrant with graffiti on it", "seeds": [1075320, 1075321, 1075322, 1075323]}
+{"prompt_id": "b1296", "prompt": "a snake curled around a wooden post", "seeds": [1075330, 1075331, 1075332, 1075333]}
+{"prompt_id": "b1299", "prompt": "a piano with an open song book above the keys ", "seeds": [1075340, 1075341, 1075342, 1075343]}
+{"prompt_id": "b1300", "prompt": "an ornate gold harp", "seeds": [1075350, 1075351, 1075352, 1075353]}
+{"prompt_id": "b1301", "prompt": "a massive modern windmill", "seeds": [1075360, 1075361, 1075362, 1075363]}
+{"prompt_id": "b1303", "prompt": "a painting of black and white vertical stripes", "seeds": [1075370, 1075371, 1075372, 1075373]}
+{"prompt_id": "b1305", "prompt": "a painting of black and white with a red border", "seeds": [1075380, 1075381, 1075382, 1075383]}
+{"prompt_id": "b1306", "prompt": "a team playing baseball", "seeds": [1075390, 1075391, 1075392, 1075393]}
+{"prompt_id": "b1308", "prompt": "a woman with long hair", "seeds": [1075400, 1075401, 1075402, 1075403]}
+{"prompt_id": "b1309", "prompt": "a man standing under a tree", "seeds": [1075410, 1075411, 1075412, 1075413]}
+{"prompt_id": "b1311", "prompt": "an elderly woman", "seeds": [1075420, 1075421]}
+{"prompt_id": "b1312", "prompt": "an old man", "seeds": [1075430, 1075431]}
+{"prompt_id": "b1315", "prompt": "a girl going to a farm", "seeds": [1075440, 1075441, 1075442, 1075443]}
+{"prompt_id": "b1317", "prompt": "a father and a son playing tennis", "seeds": [1075450, 1075451, 1075452, 1075453]}
+{"prompt_id": "b1318", "prompt": "a man heading a soccer ball", "seeds": [1075460, 1075461, 1075462, 1075463]}
+{"prompt_id": "b1321", "prompt": "a man looking at a distant mountain", "seeds": [1075470, 1075471]}
+{"prompt_id": "b1322", "prompt": "a woman looking at a house", "seeds": [1075480, 1075481]}
+{"prompt_id": "b1325", "prompt": "a man chasing a horse", "seeds": [1075490, 1075491, 1075492, 1075493]}
+{"prompt_id": "b1326", "prompt": "a pumpkin on a man's head", "seeds": [1075500, 1075501, 1075502, 1075503]}
+{"prompt_id": "b1328", "prompt": "a frustrated child", "seeds": [1075510, 1075511, 1075512, 1075513]}
+{"prompt_id": "b1329", "prompt": "a laughing woman", "seeds": [1075520, 1075521, 1075522, 1075523]}
+{"prompt_id": "b1334", "prompt": "a comic book supervillian", "seeds": [1075530, 1075531, 1075532, 1075533]}
+{"prompt_id": "b1352", "prompt": "A old phonograph made of cardboard.", "seeds": [1075540, 1075541, 1075542, 1075543]}
+{"prompt_id": "b1353", "prompt": "A castle made of cardboard.", "seeds": [1075550, 1075551]}
+{"prompt_id": "b1355", "prompt": "A photo of a panda made of water.", "seeds": [1075560, 1075561, 1075562, 1075563]}
+{"prompt_id": "b1358", "prompt": "A photo of a lotus flower made of water. ", "seeds": [1075570, 1075571, 1075572, 1075573]}
+{"prompt_id": "b1359", "prompt": "A photo of a maple leaf made of water. ", "seeds": [1075580, 1075581, 1075582, 1075583]}
+{"prompt_id": "b1364", "prompt": "trying to find my way in a big confusing world, abstract oil painting", "seeds": [1075590, 1075591, 1075592, 1075593]}
+{"prompt_id": "b1366", "prompt": "A soft beam of light shines down on an armored granite wombat warrior statue holding a broad sword. The statue stands an ornate pedestal in the cella of a temple. wide-angle lens. anime oil painting.", "seeds": [1075600, 1075601]}
+{"prompt_id": "b1368", "prompt": "A heavy metal tiger standing on a rooftop while singing and jamming on an electric guitar under a spotlight. anime illustration.", "seeds": [1075610, 1075611, 1075612, 1075613]}
+{"prompt_id": "b1372", "prompt": "Oil painting of a giant robot made of sushi, holding chopsticks.", "seeds": [1075620, 1075621]}
+{"prompt_id": "b1374", "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Child's crayon drawing.", "seeds": [1075630, 1075631, 1075632, 1075633]}
+{"prompt_id": "b1375", "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Chinese ink.", "seeds": [1075640, 1075641, 1075642, 1075643]}
+{"prompt_id": "b1376", "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Comic.", "seeds": [1075650, 1075651]}
+{"prompt_id": "b1377", "prompt": "Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Marble statue.", "seeds": [1075660, 1075661, 1075662, 1075663]}
+{"prompt_id": "b1382", "prompt": "A rusty spaceship blasts off in the foreground. A city with tall skyscrapers is in the distance, with a mountain and ocean in the background. A dark moon is in the sky. realistic high-contrast anime illustration.", "seeds": [1075670, 1075671]}
+{"prompt_id": "b1395", "prompt": "a satellite image of a costal french city there is a large park on the west side and a mountain to the north. There is a cloud covering part of the image", "seeds": [1075680, 1075681, 1075682, 1075683]}
+{"prompt_id": "b1408", "prompt": "panda mad scientist mixing sparkling chemicals, high-contrast painting", "seeds": [1075690, 1075691]}
+{"prompt_id": "b1414", "prompt": "an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants", "seeds": [1075700, 1075701, 1075702, 1075703]}
+{"prompt_id": "b1415", "prompt": "a professional high quality emoji of a lovestruck cup of boba", "seeds": [1075710, 1075711, 1075712, 1075713]}
+{"prompt_id": "b1416", "prompt": "a dutch baroque painting of a horse in a field of flowers", "seeds": [1075720, 1075721, 1075722, 1075723]}
+{"prompt_id": "b1417", "prompt": "Icon of a red heart", "seeds": [1075730, 1075731, 1075732, 1075733]}
+{"prompt_id": "b1420", "prompt": "Face of an orange frog in cartoon style", "seeds": [1075740, 1075741]}
+{"prompt_id": "b1424", "prompt": "a painting of a white country home with a wrap-around porch", "seeds": [1075750, 1075751, 1075752, 1075753]}
+{"prompt_id": "b1425", "prompt": "an oil painting of a cat playing checkers", "seeds": [1075760, 1075761]}
+{"prompt_id": "b1433", "prompt": "a pixel art corgi pizza", "seeds": [1075770, 1075771]}
+{"prompt_id": "b1434", "prompt": "a green clock in the shape of a pentagon", "seeds": [1075780, 1075781, 1075782, 1075783]}
+{"prompt_id": "b1443", "prompt": "a cartoon of a cow jumping over the moon", "seeds": [1075790, 1075791, 1075792, 1075793]}
+{"prompt_id": "b1445", "prompt": "a comic about a friendly car in the city", "seeds": [1075800, 1075801, 1075802, 1075803]}
+{"prompt_id": "b1448", "prompt": "an abstract painting with blue, red and black", "seeds": [1075810, 1075811, 1075812, 1075813]}
+{"prompt_id": "b1449", "prompt": "an abstract painting of a waterfall", "seeds": [1075820, 1075821]}
+{"prompt_id": "b1453", "prompt": "a cartoon of a happy car on the road", "seeds": [1075830, 1075831, 1075832, 1075833]}
+{"prompt_id": "b1454", "prompt": "a cartoon of a bear birthday party", "seeds": [1075840, 1075841]}
+{"prompt_id": "b1468", "prompt": "a watercolor painting of a tree and a building", "seeds": [1075850, 1075851]}
+{"prompt_id": "b1469", "prompt": "an oil painting of a tree and a building", "seeds": [1075860, 1075861]}
+{"prompt_id": "b1472", "prompt": "an abstract painting of three squares in blue, red and white", "seeds": [1075870, 1075871, 1075872, 1075873]}
+{"prompt_id": "b1473", "prompt": "an abstract painting of three squares in blue, yellow and red", "seeds": [1075880, 1075881, 1075882, 1075883]}
+{"prompt_id": "b1474", "prompt": "a painting of a cute owl on a box", "seeds": [1075890, 1075891, 1075892, 1075893]}
+{"prompt_id": "b1478", "prompt": "a drawing of a screwdriver", "seeds": [1075900, 1075901, 1075902, 1075903]}
+{"prompt_id": "b1481", "prompt": "a cloud in the shape of a teacup", "seeds": [1075910, 1075911, 1075912, 1075913]}
+{"prompt_id": "b1482", "prompt": "a cloud in the shape of a elephant", "seeds": [1075920, 1075921, 1075922, 1075923]}
+{"prompt_id": "b1484", "prompt": "a footprint shaped like a peanut", "seeds": [1075930, 1075931, 1075932, 1075933]}
+{"prompt_id": "b1489", "prompt": "a diagram of brain function", "seeds": [1075940, 1075941]}
+{"prompt_id": "b1492", "prompt": "a stop sign with a blue background", "seeds": [1075950, 1075951, 1075952, 1075953]}
+{"prompt_id": "b1496", "prompt": "a coloring book page of a horse next to a stream", "seeds": [1075960, 1075961, 1075962, 1075963]}
+{"prompt_id": "b1500", "prompt": "a sketch of a camel next to a stream", "seeds": [1075970, 1075971]}
+{"prompt_id": "b1501", "prompt": "a diagram of the star constellations", "seeds": [1075980, 1075981, 1075982, 1075983]}
+{"prompt_id": "b1502", "prompt": "a thumbnail image of an ice cream cone", "seeds": [1075990, 1075991, 1075992, 1075993]}
+{"prompt_id": "b1505", "prompt": "graffiti of a funny dog on a street wall", "seeds": [1076000, 1076001, 1076002, 1076003]}
+{"prompt_id": "b1507", "prompt": "a watercolor painting of a snowy owl standing in a grassy field", "seeds": [1076010, 1076011]}
+{"prompt_id": "b1511", "prompt": "a diagram of the solar system", "seeds": [1076020, 1076021, 1076022, 1076023]}
+{"prompt_id": "b1512", "prompt": "a drawing of a pint of beer on a brick wall", "seeds": [1076030, 1076031]}
+{"prompt_id": "b1517", "prompt": "a still life painting of a pair of shoes", "seeds": [1076040, 1076041]}
+{"prompt_id": "b1523", "prompt": "a painting of ten children on a couch", "seeds": [1076050, 1076051, 1076052, 1076053]}
+{"prompt_id": "b1525", "prompt": "a painting of a man standing under a tree", "seeds": [1076060, 1076061, 1076062, 1076063]}
+{"prompt_id": "b1526", "prompt": "a drawing of a man standing under a tree", "seeds": [1076070, 1076071]}
+{"prompt_id": "b1527", "prompt": "a cartoon of a man standing under a tree", "seeds": [1076080, 1076081, 1076082, 1076083]}
+{"prompt_id": "b1529", "prompt": "a comic about a girl going to a farm", "seeds": [1076090, 1076091, 1076092, 1076093]}
+{"prompt_id": "b1530", "prompt": "a comic about a boy and a tiger", "seeds": [1076100, 1076101, 1076102, 1076103]}
+{"prompt_id": "b1531", "prompt": "a comic about a family on a road trip", "seeds": [1076110, 1076111, 1076112, 1076113]}
+{"prompt_id": "b1532", "prompt": "a comic about a father and a son playing tennis", "seeds": [1076120, 1076121, 1076122, 1076123]}
+{"prompt_id": "b1533", "prompt": "a cartoon of a boy playing with a tiger", "seeds": [1076130, 1076131, 1076132, 1076133]}
+{"prompt_id": "b1538", "prompt": "a thumbnail image of a person skiing", "seeds": [1076140, 1076141, 1076142, 1076143]}
+{"prompt_id": "b1546", "prompt": "Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. color ink-and-wash drawing", "seeds": [1076150, 1076151, 1076152, 1076153]}
+{"prompt_id": "b1551", "prompt": "Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. woodcut", "seeds": [1076160, 1076161, 1076162, 1076163]}
+{"prompt_id": "b1553", "prompt": "Two cups of coffee, one with latte art of a lovely princess. The other has latte art of a frog.", "seeds": [1076170, 1076171]}
+{"prompt_id": "b1559", "prompt": "Two cups of coffee, one with latte art of yin yang symbol. The other has latte art of a heart.", "seeds": [1076180, 1076181, 1076182, 1076183]}
+{"prompt_id": "b1560", "prompt": "G I G G L E painted in thick colorful lettering as graffiti on a faded red brick wall with a splotch of exploding white paint.", "seeds": [1076190, 1076191, 1076192, 1076193]}
+{"prompt_id": "b1570", "prompt": "a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.", "seeds": [1076200, 1076201, 1076202, 1076203]}
+{"prompt_id": "b1575", "prompt": "a cartoon of a dog saying \"I see what you did there\"", "seeds": [1076210, 1076211, 1076212, 1076213]}
+{"prompt_id": "b1579", "prompt": "a grumpy porcupine handing a check for $10,000 to a smiling peacock", "seeds": [1076220, 1076221, 1076222, 1076223]}
+{"prompt_id": "b1581", "prompt": "a store front that has the word ‘openai’ written on it.", "seeds": [1076230, 1076231, 1076232, 1076233]}
+{"prompt_id": "b1582", "prompt": "a laptop with a maze sticker on it", "seeds": [1076240, 1076241, 1076242, 1076243]}
+{"prompt_id": "b1583", "prompt": "a yellow t-shirt with a dog on it", "seeds": [1076250, 1076251]}
+{"prompt_id": "b1584", "prompt": "a blue t-shirt with a dinosaur on it", "seeds": [1076260, 1076261]}
+{"prompt_id": "b1586", "prompt": "a bowl with a cartoon dinosaur on it", "seeds": [1076270, 1076271]}
+{"prompt_id": "b1588", "prompt": "a flag with a drawing of a dinosaur on it", "seeds": [1076280, 1076281]}
+{"prompt_id": "b1590", "prompt": "a flag with three vertical stripes that are blue, white and red", "seeds": [1076290, 1076291, 1076292, 1076293]}
+{"prompt_id": "b1594", "prompt": "a cat sitting on a box with a drawing of an elephant on it", "seeds": [1076300, 1076301]}
+{"prompt_id": "b1598", "prompt": "world's best brother t-shirt", "seeds": [1076310, 1076311, 1076312, 1076313]}
+{"prompt_id": "b1604", "prompt": "a large open book showing text and an illustration of a cat", "seeds": [1076320, 1076321, 1076322, 1076323]}
+{"prompt_id": "b1611", "prompt": "a black t-shirt with the peace sign on it", "seeds": [1076330, 1076331, 1076332, 1076333]}
+{"prompt_id": "b1614", "prompt": "a laptop screen showing an internet search", "seeds": [1076340, 1076341, 1076342, 1076343]}
+{"prompt_id": "b1615", "prompt": "a laptop screen showing a bunch of photographs", "seeds": [1076350, 1076351]}
+{"prompt_id": "b1616", "prompt": "a laptop screen showing a document being edited", "seeds": [1076360, 1076361, 1076362, 1076363]}
+{"prompt_id": "b1627", "prompt": "a wooden post with a yellow '3' painted on top", "seeds": [1076370, 1076371, 1076372, 1076373]}
+{"prompt_id": "b1629", "prompt": "a wooden post with a blue '5' painted on top", "seeds": [1076380, 1076381, 1076382, 1076383]}

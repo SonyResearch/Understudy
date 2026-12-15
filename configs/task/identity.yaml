@@ -1,0 +1,8 @@
+# @package _global_
+# A smaller calibration margin (q 0.005, stage 0 and later rounds): chosen for this task on
+# seeds disjoint from the evaluation.
+task: identity
+audit:
+  q: 0.005
+rewrite:
+  per_seed: true

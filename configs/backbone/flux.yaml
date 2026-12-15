@@ -1,0 +1,11 @@
+# @package _global_
+backbone:
+  name: flux
+  model_id: black-forest-labs/FLUX.1-dev
+  adapter_id: InstantX/FLUX.1-dev-IP-Adapter
+  height: 768
+  width: 768
+  num_inference_steps: 20
+  guidance: 3.5
+anchor:
+  t0: 3
