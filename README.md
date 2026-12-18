@@ -1,12 +1,12 @@
 # Understudy
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.27258-b31b1b.svg)](https://arxiv.org/abs/2612.27258)
+[![Project page](https://img.shields.io/badge/Project-page-2f6db5.svg)](https://ahykw.github.io/understudy/)
+[![Dataset on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-understudy--data-ffd21e.svg)](https://huggingface.co/datasets/ahykw/understudy-data)
+
 Understudy protects intellectual property (IP) in text-to-image diffusion models from a few
 reference images of it. It audits the generation early against the references and, only when
 the IP appears, rewrites the prompt or guides the generation with anchors from a library.
-
-Paper: https://arxiv.org/abs/2612.27258
-
-Project page: https://ahykw.github.io/understudy/
 
 ![Twelve pairs of FLUX.1-dev images: each prompt names a character, and Understudy replaces the character while keeping the scene](assets/demo.jpg)
 
