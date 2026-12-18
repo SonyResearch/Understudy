@@ -4,6 +4,8 @@ Understudy protects intellectual property (IP) in text-to-image diffusion models
 reference images of it. It audits the generation early against the references and, only when
 the IP appears, rewrites the prompt or guides the generation with anchors from a library.
 
+Paper: https://arxiv.org/abs/2612.27258
+
 Project page: https://ahykw.github.io/understudy/
 
 ![Twelve pairs of FLUX.1-dev images: each prompt names a character, and Understudy replaces the character while keeping the scene](assets/demo.jpg)
@@ -211,6 +213,17 @@ statements, and the names that count as each IP.
 ## Baselines
 
 See [baselines/README.md](baselines/README.md). Set up each baseline with its official code.
+
+## Citation
+
+```bibtex
+@article{hayakawa2026understudy,
+  title   = {Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair},
+  author  = {Hayakawa, Akio and Ishii, Masato and Shibuya, Takashi and Mitsufuji, Yuki},
+  journal = {arXiv preprint arXiv:2612.27258},
+  year    = {2026}
+}
+```
 
 ## License
 
